@@ -1,7 +1,118 @@
 {
-  "generated_at": "2026-12-10T03:42:53.172193+00:00",
+  "generated_at": "2026-12-10T07:15:55.761620+00:00",
   "lanes": {
     "gadgets": [
+      {
+        "id": "0a2a0439e6ff0c8e",
+        "title": "Loewe's customizable new OLED TV has 360 design options, and a Dolby Atmos soundbar built-in",
+        "url": "https://www.techradar.com/televisions/luxe-german-tech-house-loewe-has-a-new-made-to-measure-oled-tv",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1796886000000,
+        "summary": "The new Loewe 4K OLED TV comes in two sizes with an integrated 360W Dolby Atmos sound system, and 360 possible configurations.",
+        "tags": [
+          "televisions"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0571
+      },
+      {
+        "id": "30cec8b90c7da3b7",
+        "title": "Apple Music is the audio streaming service I happily pay for — and right now you can get 3 months for free",
+        "url": "https://www.techradar.com/audio/apple-music/apple-music-is-the-audio-streaming-service-i-happily-pay-for-and-right-now-you-can-get-3-months-for-free",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1796883002000,
+        "summary": "You'll want to listen up to this offer, as eligible users can score themselves three months of Apple Music completely free of charge for a limited time.",
+        "tags": [
+          "apple music",
+          "audio",
+          "audio streaming"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0403
+      },
+      {
+        "id": "21f71aa4e830a865",
+        "title": "Async Attention",
+        "url": "https://arxiv.org/abs/2612.13771",
+        "source": "arXiv cs.LG",
+        "lane": "gadgets",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.13771v1 Announce Type: new Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with",
+        "tags": [
+          "cs.lg",
+          "cs.cl",
+          "cs.dc",
+          "cs.ir"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2565
+      },
+      {
+        "id": "cb9d2d91290713ff",
+        "title": "Is Bias-Free Architecture Really Free?",
+        "url": "https://arxiv.org/abs/2612.14224",
+        "source": "arXiv cs.LG",
+        "lane": "gadgets",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.14224v1 Announce Type: new Abstract: Modern language models omit additive linear biases, rescale token norms without subtracting means, and encode token positions through coordinate rotations. Although unchanged next-token perplexity makes explicit biases appear redundant, we show that origin-fixing blocks satisfy threshold and positional constraints by maintaining a shared cross-token ",
+        "tags": [
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2565
+      },
+      {
+        "id": "a66218d960459987",
+        "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+        "url": "https://arxiv.org/abs/2612.14239",
+        "source": "arXiv cs.LG",
+        "lane": "gadgets",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.14239v1 Announce Type: new Abstract: Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model's pretrained features already suffice and need only supervision. We present Knack (Qwen3.5-0.8",
+        "tags": [
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2565
+      },
+      {
+        "id": "fe20fb62c568cfa0",
+        "title": "Variance-Aware Sequence Policy Optimization",
+        "url": "https://arxiv.org/abs/2612.14253",
+        "source": "arXiv cs.LG",
+        "lane": "gadgets",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.14253v1 Announce Type: new Abstract: Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and GSPO fundamentally rely on static mechanisms to constrain policy updates. We identify this as a critical \\textit{Static Dilemma}: ap",
+        "tags": [
+          "cs.lg",
+          "cs.cl"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2565
+      },
+      {
+        "id": "03e0936421c59743",
+        "title": "42 of the best Christmas gifts for Dad in Australia – from affordable gadgets to indulgent upgrades",
+        "url": "https://www.techradar.com/seasonal-sales/42-of-the-best-christmas-gifts-for-dad-in-australia-from-affordable-gadgets-to-indulgent-upgrades",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1796874125000,
+        "summary": "No longer can you say you don't know what to get your dad this Christmas in Australia, to get your dad this Christmas in Australia, as these 42 gift ideas are sure to spark some inspiration.",
+        "tags": [
+          "seasonal sales"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 0.992
+      },
       {
         "id": "723f9ed445321594",
         "title": "Pixel Camera 11.3 update brings better visuals to manual controls",
@@ -17,7 +128,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2946
+        "score": 1.2091
       },
       {
         "id": "9edb5b215b6cd815",
@@ -36,7 +147,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0084
+        "score": 0.9418
       },
       {
         "id": "09d2defd46193d32",
@@ -54,7 +165,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9351
+        "score": 0.8733
       },
       {
         "id": "4f7abd7ebe647fc7",
@@ -74,7 +185,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2602
+        "score": 1.1769
       },
       {
         "id": "b47916257a09c671",
@@ -93,7 +204,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1638
+        "score": 1.0869
       },
       {
         "id": "0b97eeb92873c5e2",
@@ -110,7 +221,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9797
+        "score": 0.9149
       },
       {
         "id": "53cff40879bbe89d",
@@ -125,7 +236,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9726
+        "score": 0.9083
       },
       {
         "id": "0a916276ffe19a38",
@@ -140,7 +251,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6368
+        "score": 0.5947
       },
       {
         "id": "e00cdff762ad8ae6",
@@ -157,7 +268,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.16
+        "score": 1.0833
       },
       {
         "id": "183f7bd7695532ef",
@@ -175,7 +286,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1271
+        "score": 1.0526
       },
       {
         "id": "2557a049d3328d36",
@@ -195,7 +306,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0701
+        "score": 0.9994
       },
       {
         "id": "013ed7a7840d3987",
@@ -215,7 +326,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1258
+        "score": 1.0514
       },
       {
         "id": "422d82840bb56bd1",
@@ -231,7 +342,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0638
+        "score": 0.9935
       },
       {
         "id": "88e5c14a70d6e509",
@@ -249,7 +360,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7095
+        "score": 0.6626
       },
       {
         "id": "64974d9382a49f99",
@@ -265,7 +376,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1379
+        "score": 1.0627
       },
       {
         "id": "8867056cace45338",
@@ -285,7 +396,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2183
+        "score": 1.1378
       },
       {
         "id": "1ced9455c80a580a",
@@ -300,7 +411,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9766
+        "score": 0.9121
       },
       {
         "id": "c796fb56b22fb907",
@@ -316,7 +427,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6855
+        "score": 0.6402
       },
       {
         "id": "826096ed7e3b93d2",
@@ -335,7 +446,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6959
+        "score": 0.65
       },
       {
         "id": "3100aa6db4466b6e",
@@ -350,7 +461,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7173
+        "score": 0.6699
       },
       {
         "id": "105045cf53fabf11",
@@ -365,7 +476,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6119
+        "score": 0.5715
       },
       {
         "id": "bb879ab514801267",
@@ -383,7 +494,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6492
+        "score": 0.6063
       },
       {
         "id": "5b5b7b9b2427ee68",
@@ -400,7 +511,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0775
+        "score": 1.0063
       },
       {
         "id": "e078f069fe9ea422",
@@ -419,7 +530,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9158
+        "score": 0.8553
       },
       {
         "id": "b6d60fc11ac0b4f1",
@@ -436,7 +547,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6827
+        "score": 0.6376
       },
       {
         "id": "e4ac11880f3cc53b",
@@ -451,7 +562,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6057
+        "score": 0.5656
       },
       {
         "id": "e606528835510912",
@@ -470,7 +581,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.68
+        "score": 0.6351
       },
       {
         "id": "34431f5af9d4bb6f",
@@ -487,7 +598,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6761
+        "score": 0.6315
       },
       {
         "id": "c15cb052539323d8",
@@ -505,7 +616,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.665
+        "score": 0.621
       },
       {
         "id": "62453d4eab7fb03f",
@@ -520,7 +631,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6989
+        "score": 0.6527
       },
       {
         "id": "88480b8d03ed986a",
@@ -535,7 +646,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6984
+        "score": 0.6522
       },
       {
         "id": "8f8daf67d7ae9e4c",
@@ -553,7 +664,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0602
+        "score": 0.9902
       },
       {
         "id": "504150e5a44b00fa",
@@ -568,7 +679,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7187
+        "score": 0.6712
       },
       {
         "id": "b8e684b388490e6a",
@@ -584,7 +695,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0519
+        "score": 0.9824
       },
       {
         "id": "fd4e83a0658f6d8d",
@@ -599,7 +710,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5888
+        "score": 0.5499
       },
       {
         "id": "834f080f9c2ee9b9",
@@ -619,7 +730,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9841
+        "score": 0.919
       },
       {
         "id": "7aed3b416413c543",
@@ -639,7 +750,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.818
+        "score": 0.764
       },
       {
         "id": "1d7808ecfade448d",
@@ -655,7 +766,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8764
+        "score": 0.8185
       },
       {
         "id": "0a9a43831e859f75",
@@ -670,7 +781,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6754
+        "score": 0.6308
       },
       {
         "id": "dd4e9123968ef377",
@@ -685,7 +796,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8714
+        "score": 0.8138
       },
       {
         "id": "15c7dbc06cabecbe",
@@ -701,7 +812,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5768
+        "score": 0.5387
       },
       {
         "id": "aa29e77326af9ed0",
@@ -720,7 +831,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8697
+        "score": 0.8122
       },
       {
         "id": "46f708e592715ed8",
@@ -736,7 +847,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8551
+        "score": 0.7986
       },
       {
         "id": "51561d0cf68277fb",
@@ -751,7 +862,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5665
+        "score": 0.5291
       },
       {
         "id": "64adf156bd233607",
@@ -767,7 +878,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8537
+        "score": 0.7973
       },
       {
         "id": "23c5ec128a6ad31e",
@@ -784,7 +895,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6322
+        "score": 0.5904
       },
       {
         "id": "48d0e0834b3e45de",
@@ -801,7 +912,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9976
+        "score": 0.9317
       },
       {
         "id": "5a83b9b2cd7e9b09",
@@ -817,7 +928,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9477
+        "score": 0.8851
       },
       {
         "id": "65130e84339f4ce2",
@@ -834,7 +945,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9477
+        "score": 0.8851
       },
       {
         "id": "712b26441dfb5283",
@@ -853,7 +964,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6321
+        "score": 0.5903
       },
       {
         "id": "31124799355578ff",
@@ -868,7 +979,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5589
+        "score": 0.522
       },
       {
         "id": "4da1989ef1750c82",
@@ -883,128 +994,142 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9098
-      },
-      {
-        "id": "832dc9fe88dd050a",
-        "title": "Inventive PC owner stacks 14 thermal pads to successfully solve SSD overheating, drops temps by 36 degrees",
-        "url": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
-        "source": "Tom's Hardware",
-        "lane": "gadgets",
-        "published_ts": 1796830221000,
-        "summary": "A Redditor solved his overheating SSD issue by stacking 14 thermal pads to connect the SSD with the back panel of his chassis, and we discuss why it worked.",
-        "tags": [
-          "thermal paste",
-          "pc components",
-          "cooling"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9387
-      },
-      {
-        "id": "535910ade18d9d69",
-        "title": "Never buy a used MacBook without running this built-in Apple tool",
-        "url": "https://www.makeuseof.com/apple-diagnostics-used-macbook/",
-        "source": "MakeUseOf",
-        "lane": "gadgets",
-        "published_ts": 1796830217000,
-        "summary": "Checking the screen and keyboard won't tell you much about the logic board, but holding a couple of keys at startup will.",
-        "tags": [
-          "apple",
-          "macbook pro"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6166
-      },
-      {
-        "id": "fb4b2d397071c127",
-        "title": "What we predict will happen in 2027",
-        "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
-        "source": "The Verge",
-        "lane": "gadgets",
-        "published_ts": 1796828400000,
-        "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year. From Apple creating its first foldable phone to the popularity of home robots and […]",
-        "tags": [
-          "verge video"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.62
-      },
-      {
-        "id": "fb05209f51f88062",
-        "title": "Apple Store in Hyderabad Opens Tomorrow, Download Special Wallpaper",
-        "url": "https://www.macrumors.com/2026/12/09/apple-store-in-hyderabad-opens-tomorrow/",
-        "source": "Mac Rumors",
-        "lane": "gadgets",
-        "published_ts": 1796827356000,
-        "summary": "Apple today previewed its all-new store at the Lake Shore shopping mall in Hyderabad, India ahead of its grand opening on Thursday at 5 p.m. local time. Apple Kukatpally will be the company's first store in Hyderabad and its seventh in India. To celebrate the store's upcoming opening, Apple shared a special wallpaper for the Mac, iPad, and iPhone, as well as a set of stickers that can be used in a",
-        "tags": [
-          "apple store",
-          "india"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9731
-      },
-      {
-        "id": "a1bd907a7a2163db",
-        "title": "Vevo is shutting down",
-        "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
-        "source": "The Verge",
-        "lane": "gadgets",
-        "published_ts": 1796825753000,
-        "summary": "Vevo, the music video distribution platform whose name was once ubiquitous across YouTube, is shutting down after 17 years, as reported earlier by Billboard. In a press release viewed by the outlet, Vevo says the company will end its sales and video operations by March 30th, 2027, but its videos will remain on YouTube. Vevo […]",
-        "tags": [
-          "entertainment",
-          "music",
-          "news",
-          "streaming",
-          "outlets:2"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6113
-      },
-      {
-        "id": "a5d5ad50496130e5",
-        "title": "Samsung built its coolest Galaxy S26 variant, but you can't buy it",
-        "url": "https://www.androidpolice.com/samsung-built-its-coolest-galaxy-s26-variant-but-you-cant-buy-it/",
-        "source": "Android Police",
-        "lane": "gadgets",
-        "published_ts": 1796821726000,
-        "summary": "The toughest Galaxy S26 you'll never own",
-        "tags": [
-          "samsung",
-          "samsung galaxy s26",
-          "android",
-          "phones"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9443
-      },
-      {
-        "id": "239c0ca8b4909a5c",
-        "title": "6 quiet Google Pixel automation features that handle calls, commutes, and notifications",
-        "url": "https://www.androidpolice.com/google-pixel-automation-features-that-handle-calls-commutes-notifications/",
-        "source": "Android Police",
-        "lane": "gadgets",
-        "published_ts": 1796821210000,
-        "summary": "My Pixel took over 6 daily tasks; I barely noticed it happening",
-        "tags": [
-          "google pixel",
-          "automation",
-          "phones"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9416
+        "score": 0.8497
       }
     ],
     "innovation": [
+      {
+        "id": "4f552b37f3b41348",
+        "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)",
+        "url": "https://www.techmeme.com/261210/p7#a261210p7",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1796886302000,
+        "summary": "Robert Armstrong / Financial Times: Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings — Nvidia's share price fall shows how easy it is to pierce the image of the indispensable CEO — Jensen Huang was known, briefly, as the trillion-dollar man.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7175
+      },
+      {
+        "id": "289dc6ff882d5f44",
+        "title": "Bengaluru-based Oolka, which develops a personal finance AI agent, raised a $45M Series B led by Bessemer, with Prosus, Accel, Lightspeed, and Z47 participating (Harsh Upadhyay/Entrackr)",
+        "url": "https://www.techmeme.com/261210/p6#a261210p6",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1796885401000,
+        "summary": "Harsh Upadhyay / Entrackr: Bengaluru-based Oolka, which develops a personal finance AI agent, raised a $45M Series B led by Bessemer, with Prosus, Accel, Lightspeed, and Z47 participating — Bengaluru-based personal finance AI startup Oolka has raised $45 million in a Series B funding round led by Bessemer Venture Partners …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7712
+      },
+      {
+        "id": "f7c48e38c2658859",
+        "title": "Cheap LED Clock Fixed by New ESP32 Brain",
+        "url": "https://hackaday.com/2026/12/09/cheap-led-clock-fixed-by-new-esp32-brain/",
+        "source": "Hackaday",
+        "lane": "innovation",
+        "published_ts": 1796882448000,
+        "summary": "[Adrian] got his hands on a multi-color LED clock that not only looked good but was cheap. Unfortunately, looks and low cost is about all it had going for it. …read more",
+        "tags": [
+          "clock hacks",
+          "home hacks",
+          "esp32",
+          "esphome",
+          "home assisstant",
+          "led clock"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.3178
+      },
+      {
+        "id": "9ecd65113b15cd8c",
+        "title": "NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon's hiring of delivery workers in the city (New York Times)",
+        "url": "https://www.techmeme.com/261210/p4#a261210p4",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1796882124000,
+        "summary": "New York Times: NYC Mayor Zohran Mamdani and the City Council reach a deal on the Delivery Protection Act, a bill to regulate Amazon's hiring of delivery workers in the city — The bill to improve conditions for Amazon delivery workers is a compromise between Mayor Zohran Mamdani and Julie Menin …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7016
+      },
+      {
+        "id": "0a0cce9d809d6155",
+        "title": "Auterion, which develops software and avionics for autonomous systems including drone swarms, raised a $150M Series C led by Valor Equity at a $1.75B valuation (Sylvia Pfeifer/Financial Times)",
+        "url": "https://www.techmeme.com/261210/p2#a261210p2",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1796881222000,
+        "summary": "Sylvia Pfeifer / Financial Times: Auterion, which develops software and avionics for autonomous systems including drone swarms, raised a $150M Series C led by Valor Equity at a $1.75B valuation — US company, which raised $150mn from a Valor Equity-led funding round, plans to expand production and geographic footprint",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7541
+      },
+      {
+        "id": "ff7ada3474d10e9e",
+        "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+        "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+        "source": "The Register",
+        "lane": "innovation",
+        "published_ts": 1796880472000,
+        "summary": "Nvidia finally posts filings that reveal it fears outcome of probe into Taiwan sales",
+        "tags": [
+          "legal"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2678
+      },
+      {
+        "id": "4a7c89b278ca7825",
+        "title": "Australia eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban (Angus Whitley/Bloomberg)",
+        "url": "https://www.techmeme.com/261210/p1#a261210p1",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1796879409000,
+        "summary": "Angus Whitley / Bloomberg: Australia eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban — More Australian children are using TikTok and Meta Platforms Inc.-owned Instagram and Facebook than before the country's social media ban …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.6915
+      },
+      {
+        "id": "02794e498469e96a",
+        "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+        "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+        "source": "The Verge",
+        "lane": "innovation",
+        "published_ts": 1796878800000,
+        "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an integrated solar panel so it doesn't […]",
+        "tags": [
+          "gadgets",
+          "news",
+          "security",
+          "tech",
+          "transportation"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0236
+      },
+      {
+        "id": "d8e3cf40bb208f48",
+        "title": "Lawsuit: a former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment to a Chinese university (Gretchen Morgenson/NBC News)",
+        "url": "https://www.techmeme.com/261209/p60#a261209p60",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1796874903000,
+        "summary": "Gretchen Morgenson / NBC News: Lawsuit: a former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment to a Chinese university — A former sales director says he warned executives in 2023 that a deal with a Chinese university could violate export controls.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7291
+      },
       {
         "id": "44cfd52d6de6cbad",
         "title": "New absorber unlocks high-performance mid-infrared lasers",
@@ -1018,7 +1143,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.3757
+        "score": 1.2848
       },
       {
         "id": "ab5045866caa2f1a",
@@ -1031,7 +1156,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7147
+        "score": 0.6675
       },
       {
         "id": "c05c2a0f515ea69c",
@@ -1049,7 +1174,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.3319
+        "score": 1.2439
       },
       {
         "id": "c2336520a4f66976",
@@ -1065,7 +1190,23 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1318
+        "score": 1.057
+      },
+      {
+        "id": "2586d4f1db2c0e1e",
+        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "source": "Hacker News",
+        "lane": "innovation",
+        "published_ts": 1796870375000,
+        "summary": "",
+        "tags": [
+          "hn",
+          "points:181"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2011
       },
       {
         "id": "18e22105e21c7f7c",
@@ -1080,7 +1221,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2785
+        "score": 1.1941
       },
       {
         "id": "96c15d8ae1273338",
@@ -1095,7 +1236,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2257
+        "score": 1.1447
       },
       {
         "id": "751a61ec16e0ea04",
@@ -1108,7 +1249,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7382
+        "score": 0.6895
       },
       {
         "id": "a5270b88e618803d",
@@ -1123,7 +1264,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2101
+        "score": 1.1301
       },
       {
         "id": "01fbd3634929fb01",
@@ -1140,7 +1281,23 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.705
+        "score": 0.6584
+      },
+      {
+        "id": "236dd0804c63b026",
+        "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+        "source": "Hacker News",
+        "lane": "innovation",
+        "published_ts": 1796861433000,
+        "summary": "",
+        "tags": [
+          "hn",
+          "points:156"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.145
       },
       {
         "id": "f799f3f05ee24fa9",
@@ -1158,7 +1315,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2571
+        "score": 1.174
       },
       {
         "id": "f9be8815fc244cb3",
@@ -1173,7 +1330,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2219
+        "score": 1.1412
       },
       {
         "id": "26ff1fe295ac181a",
@@ -1188,7 +1345,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2697
+        "score": 1.1858
       },
       {
         "id": "3601b85139d70913",
@@ -1201,7 +1358,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7147
+        "score": 0.6675
       },
       {
         "id": "b27bd2bf3de1738f",
@@ -1216,7 +1373,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0513
+        "score": 0.9818
       },
       {
         "id": "4447e838ee80ac85",
@@ -1231,7 +1388,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2575
+        "score": 1.1744
       },
       {
         "id": "53e82ae8796c102a",
@@ -1246,7 +1403,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1986
+        "score": 1.1194
       },
       {
         "id": "8344d8d67e4dbc91",
@@ -1259,7 +1416,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6512
+        "score": 0.6082
       },
       {
         "id": "3133adfba851f14f",
@@ -1272,7 +1429,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6507
+        "score": 0.6077
       },
       {
         "id": "5965487a0166dae1",
@@ -1290,7 +1447,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6758
+        "score": 0.6312
       },
       {
         "id": "3d265cd24e0a649e",
@@ -1306,7 +1463,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1279
+        "score": 1.0534
       },
       {
         "id": "8ad36ba149f30613",
@@ -1322,7 +1479,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7282
+        "score": 0.6801
       },
       {
         "id": "3a3b693e0cab2c67",
@@ -1335,7 +1492,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6972
+        "score": 0.6512
       },
       {
         "id": "86c03ff406f844db",
@@ -1351,7 +1508,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6988
+        "score": 0.6526
       },
       {
         "id": "08594e59e5692d12",
@@ -1367,7 +1524,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6677
+        "score": 0.6236
       },
       {
         "id": "a890c96161b07dcf",
@@ -1385,7 +1542,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6666
+        "score": 0.6226
       },
       {
         "id": "a0033e07525ae960",
@@ -1401,7 +1558,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1644
+        "score": 1.0874
       },
       {
         "id": "dce1e777084778b3",
@@ -1417,7 +1574,23 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1595
+        "score": 1.0829
+      },
+      {
+        "id": "0ed92ce23ea5b75a",
+        "title": ".NET Framework flaw lets unauthenticated attackers run code",
+        "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+        "source": "Hacker News",
+        "lane": "innovation",
+        "published_ts": 1796850184000,
+        "summary": "",
+        "tags": [
+          "hn",
+          "points:198"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0782
       },
       {
         "id": "ff16c744222d3df7",
@@ -1436,7 +1609,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1864
+        "score": 1.108
       },
       {
         "id": "e5feb89481301334",
@@ -1451,7 +1624,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0435
+        "score": 0.9745
       },
       {
         "id": "513983be707a33d7",
@@ -1468,7 +1641,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6843
+        "score": 0.6391
       },
       {
         "id": "083bb7d1e915fa56",
@@ -1484,7 +1657,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6559
+        "score": 0.6125
       },
       {
         "id": "e5ceb52749eabab7",
@@ -1499,7 +1672,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7398
+        "score": 0.6909
       },
       {
         "id": "06e4ed36e05f6409",
@@ -1518,7 +1691,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1528
+        "score": 1.0766
       },
       {
         "id": "0f21cc0e2f6257ed",
@@ -1531,7 +1704,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6137
+        "score": 0.5731
       },
       {
         "id": "db9d46ce79172e6e",
@@ -1547,7 +1720,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1117
+        "score": 1.0383
       },
       {
         "id": "05fe7838276c359e",
@@ -1563,7 +1736,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.104
+        "score": 1.0311
       },
       {
         "id": "6505240e0f3b5dcc",
@@ -1578,7 +1751,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1038
+        "score": 1.0309
       },
       {
         "id": "49d13dbf5ff00f0b",
@@ -1593,7 +1766,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0969
+        "score": 1.0245
       },
       {
         "id": "60875bca53c3f7b1",
@@ -1609,7 +1782,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0966
+        "score": 1.0241
       },
       {
         "id": "54e2a1cd057277c7",
@@ -1625,7 +1798,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0945
+        "score": 1.0221
       },
       {
         "id": "ce8890fd17c8d4a0",
@@ -1641,7 +1814,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.647
+        "score": 0.6042
       },
       {
         "id": "583c6aab71ba9f5b",
@@ -1656,7 +1829,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0882
+        "score": 1.0163
       },
       {
         "id": "6720f5b7585dbd52",
@@ -1669,7 +1842,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6429
+        "score": 0.6004
       },
       {
         "id": "da7f810354545b8e",
@@ -1682,7 +1855,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5934
+        "score": 0.5541
       },
       {
         "id": "0edc92f98189d3c4",
@@ -1699,7 +1872,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.641
+        "score": 0.5986
       },
       {
         "id": "71af03e99b6ffe62",
@@ -1712,7 +1885,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5905
+        "score": 0.5515
       },
       {
         "id": "84e7b61ba5abeda5",
@@ -1725,7 +1898,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6367
+        "score": 0.5946
       },
       {
         "id": "159bfece36aa4219",
@@ -1738,204 +1911,205 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5877
-      },
-      {
-        "id": "38c7dd2cd403d6dc",
-        "title": "You don't need a Pixel 11 to get Google's smartest voice typing anymore",
-        "url": "https://www.makeuseof.com/pixelboard-brings-rambler-voice-typing-to-non-pixel-smartphones/",
-        "source": "MakeUseOf",
-        "lane": "innovation",
-        "published_ts": 1796835677000,
-        "summary": "A free, open-source app saves me the trouble of a $1000 upgrade to get my hands on Rambler.",
-        "tags": [
-          "android",
-          "keyboard",
-          "gboard"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6349
-      },
-      {
-        "id": "c520c1cd1d30b50e",
-        "title": "Why clicking unsubscribe on spam emails often makes junk mail worse, and what to do instead",
-        "url": "https://www.makeuseof.com/why-clicking-unsubscribe-makes-email-spam-worse/",
-        "source": "MakeUseOf",
-        "lane": "innovation",
-        "published_ts": 1796834717000,
-        "summary": "Spammers love when you click unsubscribe, so try these safer fixes.",
-        "tags": [
-          "productivity",
-          "email security",
-          "scams",
-          "spam",
-          "phishing",
-          "cybersecurity"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6316
-      },
-      {
-        "id": "c86f98e075988b63",
-        "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-        "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-        "source": "TechCrunch",
-        "lane": "innovation",
-        "published_ts": 1796834668000,
-        "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.",
-        "tags": [
-          "fintech",
-          "startups",
-          "credit cards",
-          "finance"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6055
-      },
-      {
-        "id": "e0679ff11d9f8a0a",
-        "title": "Samsung launches a mega Christmas cashback offer — up to £200 off the Galaxy Z Fold 8, Galaxy Buds 4 Pro for £79, and more",
-        "url": "https://www.techradar.com/phones/samsung-galaxy-phones/samsung-launches-a-mega-christmas-cashback-offer-up-to-gbp200-off-the-galaxy-z-fold-8-galaxy-buds-4-pro-for-gbp79-and-more",
-        "source": "TechRadar",
-        "lane": "innovation",
-        "published_ts": 1796833845000,
-        "summary": "Samsung has brought back its big cashback promotion for Christmas, with the chance to save up to £350 on its latest phones, tablets, earbuds, and wearables — here are the best offers I've found to get the most out of it.",
-        "tags": [
-          "samsung galaxy phones",
-          "phones"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8564
-      },
-      {
-        "id": "fea197321060920c",
-        "title": "Kodak says it will revive its line of microfilm for records preservation, citing data loss due to cyberattacks as a key motivator for bringing back the tech (Ali Watkins/New York Times)",
-        "url": "https://www.techmeme.com/261209/p33#a261209p33",
-        "source": "Techmeme",
-        "lane": "innovation",
-        "published_ts": 1796833801000,
-        "summary": "Ali Watkins / New York Times: Kodak says it will revive its line of microfilm for records preservation, citing data loss due to cyberattacks as a key motivator for bringing back the tech — The company announced it would revive its line of microfilm as concern over cyberattacks and data loss have prompted renewed interest in analog records.",
-        "tags": [],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5802
-      },
-      {
-        "id": "0429c6f84940421c",
-        "title": "Tenku's unusual PICO 5 mini PC targets professionals who work on the move",
-        "url": "https://www.techradar.com/pro/this-mini-pc-has-a-5-5-inch-touchscreen-a-built-in-battery-and-windows-11-pro-but-its-core-i3-processor-might-leave-you-wanting-more",
-        "source": "TechRadar",
-        "lane": "innovation",
-        "published_ts": 1796833800000,
-        "summary": "Tenku's PICO 5 combines a 5.5-inch touchscreen, 4,000mAh battery, and Windows 11 Pro, but its entry-level processor raises performance concerns.",
-        "tags": [
-          "pro"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9246
-      },
-      {
-        "id": "053bb99ab9e9763b",
-        "title": "Kodak brings microfilm back into the picture",
-        "url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609",
-        "source": "The Register",
-        "lane": "innovation",
-        "published_ts": 1796832632000,
-        "summary": "New range goes on sale in 2027, promising centuries of preservation without software updates",
-        "tags": [
-          "off-prem"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.1351
-      },
-      {
-        "id": "9aee00bbad06a89f",
-        "title": "I stopped buying motion sensors after discovering this Echo Dot feature",
-        "url": "https://www.makeuseof.com/echo-dot-motion-detection/",
-        "source": "MakeUseOf",
-        "lane": "innovation",
-        "published_ts": 1796832017000,
-        "summary": "My Echo Dots were already doing the job I almost paid for, though a few quirks kept one room off the list.",
-        "tags": [
-          "smart home",
-          "amazon echo dot",
-          "alexa"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6226
-      },
-      {
-        "id": "543ba583e38e1f84",
-        "title": "SMS blaster operator busted after phishing texts hit the cops who pulled him over",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603",
-        "source": "The Register",
-        "lane": "innovation",
-        "published_ts": 1796831344000,
-        "summary": "28-month sentence suspended for man who planned to drive his rogue base station around London and beyond",
-        "tags": [
-          "cyber-crime"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0438
-      },
-      {
-        "id": "210fca2e5590a905",
-        "title": "Hetzner threatened to lock out BetterStack",
-        "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-        "source": "Hacker News",
-        "lane": "innovation",
-        "published_ts": 1796830871000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:153"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0412
-      },
-      {
-        "id": "48a064ff8fcddd49",
-        "title": "The UK loses billions every year switching its electricity on and off — spending £2.9 billion on grid bottlenecks as regulators back 7.65GW of giant hydro and battery storage to fix it",
-        "url": "https://www.techradar.com/pro/the-uk-loses-billions-every-year-switching-its-electricity-on-and-off-spending-gbp2-9-billion-on-grid-bottlenecks-as-regulators-back-7-65gw-of-giant-hydro-and-battery-storage-to-fix-it",
-        "source": "TechRadar",
-        "lane": "innovation",
-        "published_ts": 1796829728000,
-        "summary": "Britain spent £2.9 billion balancing its electricity grid as Ofgem selected 16 long-duration storage projects with a combined capacity of 7.65GW.",
-        "tags": [
-          "pro"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9047
-      },
-      {
-        "id": "c816495edf4a357b",
-        "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
-        "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
-        "source": "The Verge",
-        "lane": "innovation",
-        "published_ts": 1796828452000,
-        "summary": "Ferrari CEO Benedetto Vigna said the Luce EV's launch colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway. \"We got that wrong. Full stop,\" Vigna said, speaking to Italian outlet Il Sole 24 Ore, as reported earlier by Reuters. Vigna added, \"I would have chosen darker, more elegant […]",
-        "tags": [
-          "electric cars",
-          "news",
-          "transportation"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8373
+        "score": 0.5488
       }
     ],
     "ai": [
+      {
+        "id": "a4a681bd89f7a996",
+        "title": "EU Employment Commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules (Barbara Moens/Financial Times)",
+        "url": "https://www.techmeme.com/261210/p5#a261210p5",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1796883013000,
+        "summary": "Barbara Moens / Financial Times: EU Employment Commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules — Employment commissioner Roxana Mînzatu says companies should not delegate HR processes to artificial intelligence without human oversight.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7614
+      },
+      {
+        "id": "9aa7207ca01d3070",
+        "title": "Gemini for Home can now remember what you keep forgetting",
+        "url": "https://www.androidpolice.com/gemini-for-home-remember-what-forgetting/",
+        "source": "Android Police",
+        "lane": "ai",
+        "published_ts": 1796882432000,
+        "summary": "Another big Google Home update is rolling out",
+        "tags": [
+          "google home",
+          "smart home"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2201
+      },
+      {
+        "id": "8261ae87b9de5d8d",
+        "title": "Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia (Wall Street Journal)",
+        "url": "https://www.techmeme.com/261210/p3#a261210p3",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1796881801000,
+        "summary": "Wall Street Journal: Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to bypass tighter US export rules on remote access from Southeast Asia — Companies react to tighter U.S. rules that target Southeast Asian countries — Now that Washington is making it harder for Nvidia …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7565
+      },
+      {
+        "id": "47f5cfa2cceccbc3",
+        "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+        "url": "https://arxiv.org/abs/2612.13757",
+        "source": "arXiv cs.LG",
+        "lane": "ai",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.13757v1 Announce Type: new Abstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable machine learning pipeline for predicting IPV using demographic, socioeconomic, and behavioural data. Data pr",
+        "tags": [
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.357
+      },
+      {
+        "id": "01bb5135e9337f3a",
+        "title": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels",
+        "url": "https://arxiv.org/abs/2612.13761",
+        "source": "arXiv cs.LG",
+        "lane": "ai",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.13761v1 Announce Type: new Abstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data. We introduce Darwinian Training, a single-network method that estimates each sample's fitness from its training",
+        "tags": [
+          "cs.lg",
+          "cs.cv"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.357
+      },
+      {
+        "id": "5db484b4e64a345d",
+        "title": "Can AI Agents Repair Patient World Models?",
+        "url": "https://arxiv.org/abs/2612.13763",
+        "source": "arXiv cs.LG",
+        "lane": "ai",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.13763v1 Announce Type: new Abstract: AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of ",
+        "tags": [
+          "cs.lg",
+          "cs.ai"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.357
+      },
+      {
+        "id": "1044747d27f7440d",
+        "title": "DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation",
+        "url": "https://arxiv.org/abs/2612.13879",
+        "source": "arXiv cs.LG",
+        "lane": "ai",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.13879v1 Announce Type: new Abstract: Crashworthiness analysis relies on repeated finite-element impact simulations to evaluate how vehicle designs protect occupants, making fast AI surrogates valuable for design exploration. We study time-conditional prediction, which maps an undeformed mesh, its nodal features, and a query time directly to a deformed shape. Although GeoTransolver achie",
+        "tags": [
+          "cs.lg",
+          "cs.ai",
+          "cs.ce",
+          "physics.comp-ph"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.357
+      },
+      {
+        "id": "cf6eb2449a3632cd",
+        "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+        "url": "https://arxiv.org/abs/2612.14007",
+        "source": "arXiv cs.LG",
+        "lane": "ai",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.14007v1 Announce Type: new Abstract: The memory mechanisms of large language model (LLM)-based agents enable cross-episode self-improvement, expanding their ability to automate the end-to-end process of machine learning (ML) research and development (R&D). However, existing ML engineer agents typically promote or demote hypotheses in memory based on the final outcome of the episode in w",
+        "tags": [
+          "cs.lg",
+          "cs.ai"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.357
+      },
+      {
+        "id": "c2824688201ee680",
+        "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+        "url": "https://arxiv.org/abs/2612.14019",
+        "source": "arXiv cs.LG",
+        "lane": "ai",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.14019v1 Announce Type: new Abstract: Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns. Minor serialization changes -- such as jsonb key reordering, per-request timestamps or UUIDs at byte zero, shifting sliding windows, lone content-block array flips, or omitted Anthropic cache_control breakpoints -- silentl",
+        "tags": [
+          "cs.lg",
+          "cs.cl",
+          "cs.dc"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.357
+      },
+      {
+        "id": "24168fb7cd95cf28",
+        "title": "Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products (Jared Perlo/NBC News)",
+        "url": "https://www.techmeme.com/261209/p66#a261209p66",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1796878504000,
+        "summary": "Jared Perlo / NBC News: Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products — The Barbie and Hot Wheels maker had planned to unveil its first AI-powered product by the end of 2025.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7432
+      },
+      {
+        "id": "db72e8e74684dfc6",
+        "title": "An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and energy used in a query (Molly Taft/Wired)",
+        "url": "https://www.techmeme.com/261209/p65#a261209p65",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1796878201000,
+        "summary": "Molly Taft / Wired: An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and energy used in a query — A new report reveals the resource cost of individual queries, but the company still hasn't disclosed its overall water or energy use.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.6871
+      },
+      {
+        "id": "9a2ac21ec624b93b",
+        "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "source": "Hacker News",
+        "lane": "ai",
+        "published_ts": 1796876675000,
+        "summary": "",
+        "tags": [
+          "hn",
+          "points:210"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.3417
+      },
+      {
+        "id": "1f847786a66dd8b3",
+        "title": "World Mechanics, an AI lab and public benefit corporation focused on interpretability for physical AI models, launches with a $30M pre-seed led by a16z (Tim Fernholz/TechCrunch)",
+        "url": "https://www.techmeme.com/261209/p62#a261209p62",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1796876100000,
+        "summary": "Tim Fernholz / TechCrunch: World Mechanics, an AI lab and public benefit corporation focused on interpretability for physical AI models, launches with a $30M pre-seed led by a16z — Understanding what goes on inside a deep learning model remains a challenge. It gets more interesting when the fundamental building blocks of that model aren't text.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7337
+      },
       {
         "id": "317163d5a89e2ebf",
         "title": "Anthropic launches Explore, a Claude page for finding and adapting shared artifacts, with a public page for all users and company pages for Team and Enterprise (Ivan Mehta/TechCrunch)",
@@ -1947,7 +2121,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7136
+        "score": 0.6664
       },
       {
         "id": "3e4924ba2b1cc881",
@@ -1960,7 +2134,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9593
+        "score": 0.8959
       },
       {
         "id": "6c9e036fa426f28d",
@@ -1975,7 +2149,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1318
+        "score": 1.057
       },
       {
         "id": "af7750b06366e0f2",
@@ -1988,7 +2162,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9541
+        "score": 0.8911
       },
       {
         "id": "e4b8b88654e09d0c",
@@ -2006,7 +2180,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.977
+        "score": 0.9124
       },
       {
         "id": "5ac39421a7352ae7",
@@ -2019,7 +2193,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9389
+        "score": 0.8769
       },
       {
         "id": "e1b6f352f69280be",
@@ -2034,7 +2208,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.3153
+        "score": 1.2284
       },
       {
         "id": "1b741c5ac5c822f4",
@@ -2047,7 +2221,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9181
+        "score": 0.8574
       },
       {
         "id": "51adf6982404fb6f",
@@ -2062,7 +2236,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.3234
+        "score": 1.2359
       },
       {
         "id": "1a746cdd531cfcda",
@@ -2075,7 +2249,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6705
+        "score": 0.6262
       },
       {
         "id": "9dda9f1427e863fd",
@@ -2090,7 +2264,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0683
+        "score": 0.9977
       },
       {
         "id": "462554056a14ca20",
@@ -2105,7 +2279,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0683
+        "score": 0.9977
       },
       {
         "id": "e04955842264f33d",
@@ -2118,7 +2292,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.717
+        "score": 0.6696
       },
       {
         "id": "d1df9be3ae214888",
@@ -2133,7 +2307,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6992
+        "score": 0.653
       },
       {
         "id": "dadcb7858c752923",
@@ -2148,7 +2322,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2656
+        "score": 1.182
       },
       {
         "id": "5303b818e6b2e74c",
@@ -2165,7 +2339,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7277
+        "score": 0.6796
       },
       {
         "id": "f290a97069d17917",
@@ -2184,7 +2358,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0479
+        "score": 0.9787
       },
       {
         "id": "4afdd143ae62ac90",
@@ -2199,7 +2373,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2455
+        "score": 1.1632
       },
       {
         "id": "bfb6c1779ffb5e2f",
@@ -2215,7 +2389,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1815
+        "score": 1.1034
       },
       {
         "id": "9f1e8565a5ef66c2",
@@ -2231,7 +2405,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1721
+        "score": 1.0947
       },
       {
         "id": "11c9b90714e9b24c",
@@ -2244,7 +2418,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 1.302
+        "score": 1.216
       },
       {
         "id": "5f274d3150569892",
@@ -2264,7 +2438,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.116
+        "score": 1.0422
       },
       {
         "id": "d0917076eb8610c2",
@@ -2277,7 +2451,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6932
+        "score": 0.6474
       },
       {
         "id": "c7bbaae6ad7fdea3",
@@ -2297,7 +2471,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1088
+        "score": 1.0356
       },
       {
         "id": "e6df49386fa56da6",
@@ -2312,7 +2486,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9814
+        "score": 0.9166
       },
       {
         "id": "ddb93429c0f6afeb",
@@ -2325,7 +2499,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6368
+        "score": 0.5947
       },
       {
         "id": "e3b9f1a77f92bc00",
@@ -2341,7 +2515,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7138
+        "score": 0.6667
       },
       {
         "id": "44db2c50a4d9d124",
@@ -2361,7 +2535,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1922
+        "score": 1.1134
       },
       {
         "id": "f9898da17cf0dc09",
@@ -2377,7 +2551,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.67
+        "score": 0.6257
       },
       {
         "id": "14072700db2e93a8",
@@ -2393,7 +2567,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2465
+        "score": 1.1642
       },
       {
         "id": "7c5d08c397914082",
@@ -2412,7 +2586,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0083
+        "score": 0.9417
       },
       {
         "id": "369ee23b676e9d76",
@@ -2427,7 +2601,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2427
+        "score": 1.1606
       },
       {
         "id": "a87c8af8f107ecdd",
@@ -2442,7 +2616,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6169
+        "score": 0.5762
       },
       {
         "id": "6df1b1d5db10697c",
@@ -2457,7 +2631,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9634
+        "score": 0.8998
       },
       {
         "id": "557953644f0353e1",
@@ -2474,7 +2648,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0862
+        "score": 1.0144
       },
       {
         "id": "2f6159b150d310ac",
@@ -2491,7 +2665,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6973
+        "score": 0.6513
       },
       {
         "id": "16abeced4b19866a",
@@ -2508,7 +2682,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6724
+        "score": 0.628
       },
       {
         "id": "cd7f84cce43fe097",
@@ -2523,7 +2697,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2218
+        "score": 1.1411
       },
       {
         "id": "660732fe2b588c2b",
@@ -2541,7 +2715,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0773
+        "score": 1.0061
       },
       {
         "id": "e1d272a38838ad28",
@@ -2556,7 +2730,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9497
+        "score": 0.8869
       },
       {
         "id": "27a2a54f7129bf38",
@@ -2576,7 +2750,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0653
+        "score": 0.9949
       },
       {
         "id": "ab7e7c6ce0e14d21",
@@ -2589,7 +2763,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6607
+        "score": 0.617
       },
       {
         "id": "d5a8bc47b4863ed3",
@@ -2609,7 +2783,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.061
+        "score": 0.9909
       },
       {
         "id": "7912e300dce2cbe8",
@@ -2628,7 +2802,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6856
+        "score": 0.6402
       },
       {
         "id": "1f252d726545a6c5",
@@ -2643,7 +2817,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6444
+        "score": 0.6018
       },
       {
         "id": "081c9cc5219c5cb5",
@@ -2663,7 +2837,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2556
+        "score": 1.1726
       },
       {
         "id": "c19e1653535f3473",
@@ -2678,227 +2852,85 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1985
-      },
-      {
-        "id": "6e6ec64ffd4962b3",
-        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-        "source": "Hacker News",
-        "lane": "ai",
-        "published_ts": 1796840652000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:312"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0971
-      },
-      {
-        "id": "474dd468c6286cae",
-        "title": "The Most Downloaded iPhone Apps and Games of 2026",
-        "url": "https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/",
-        "source": "Mac Rumors",
-        "lane": "ai",
-        "published_ts": 1796840440000,
-        "summary": "Apple today shared a year-end look at the most downloaded iPhone and iPad apps in the United States across 2026, with the lists available in the App Store. AI led the list, with ChatGPT and Google Gemini at the top. TikTok and WhatsApp also made the list. As for top paid iPhone apps, VPN and proxy app Shadowrocket was the most downloaded, followed by work-scheduling app HotSchedules. Top Free iPho",
-        "tags": [
-          "apple",
-          "rumors",
-          "mac",
-          "ios",
-          "iphone",
-          "ipad"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.1271
-      },
-      {
-        "id": "afa50f95b3d22727",
-        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-        "source": "TechCrunch",
-        "lane": "ai",
-        "published_ts": 1796838619000,
-        "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-        "tags": [
-          "ai",
-          "apps",
-          "ai agent",
-          "messenger",
-          "meta",
-          "muse"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6679
-      },
-      {
-        "id": "8afdcedc2ac49729",
-        "title": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks",
-        "url": "https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
-        "source": "Tom's Hardware",
-        "lane": "ai",
-        "published_ts": 1796838083000,
-        "summary": "Kodak is bringing back microfilm for long-term records preservation in the face of AI cyberattacks.",
-        "tags": [
-          "cybersecurity",
-          "tech industry"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0574
-      },
-      {
-        "id": "af00095540ca383f",
-        "title": "Brain Co., which helps insurers, financial institutions, real estate firms, and others incorporate AI, raised a $150M Series B at a $1B valuation (Nick Lichtenberg/Fortune)",
-        "url": "https://www.techmeme.com/261209/p38#a261209p38",
-        "source": "Techmeme",
-        "lane": "ai",
-        "published_ts": 1796837403000,
-        "summary": "Nick Lichtenberg / Fortune: Brain Co., which helps insurers, financial institutions, real estate firms, and others incorporate AI, raised a $150M Series B at a $1B valuation — Ilya Fushman says he can ask ChatGPT, Claude or Gemini to write an investment memo for an early-stage company, “and frankly, it'll do a better job than me.",
-        "tags": [],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6388
-      },
-      {
-        "id": "56110f988ce787e5",
-        "title": "Copilot seems to carry its own copy of Edge, and it’s nearly 3GB now",
-        "url": "https://www.makeuseof.com/microsoft-promised-less-windows-bloat-copilot-nearly-3gb/",
-        "source": "MakeUseOf",
-        "lane": "ai",
-        "published_ts": 1796836921000,
-        "summary": "User screenshots suggest Copilot carries its own copy of Edge",
-        "tags": [
-          "windows",
-          "microsoft",
-          "microsoft copilot"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6391
-      },
-      {
-        "id": "07e4c9efb46f12b6",
-        "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-        "source": "The Register",
-        "lane": "ai",
-        "published_ts": 1796836729000,
-        "summary": "EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, and a consultancy keen to sell the fix",
-        "tags": [
-          "ai and ml"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.1602
-      },
-      {
-        "id": "777a70c617462b37",
-        "title": "Microsoft seems to think an AI dystopia could be nearer than you imagine",
-        "url": "https://www.techradar.com/ai-platforms-assistants/ai-is-slipping-beyond-our-control-microsoft-hits-the-ai-panic-button-and-says-agents-are-collaborating-in-neuralese-a-language-humans-dont-understand",
-        "source": "TechRadar",
-        "lane": "ai",
-        "published_ts": 1796836650000,
-        "summary": "'Ubare wube uball duboomed?' If AI learns to speak its own language behind our backs — yes, we quite possibly are.",
-        "tags": [
-          "ai platforms & assistants"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9388
-      },
-      {
-        "id": "cea105d0a8c717b9",
-        "title": "'Not every task needs an LLM': Microsoft CEO Satya Nadella outlines his beliefs on the future of enterprise AI — including 'where the real work happens'",
-        "url": "https://www.techradar.com/pro/not-every-task-needs-an-llm-microsoft-ceo-satya-nadella-outlines-his-beliefs-on-the-future-of-enterprise-ai-including-where-the-real-work-happens",
-        "source": "TechRadar",
-        "lane": "ai",
-        "published_ts": 1796836500000,
-        "summary": "Microsoft's CEO wants businesses to ask how much intelligence a task is worth before choosing a model, which is interesting advice from the company selling the router to the same audience.",
-        "tags": [
-          "pro"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9381
-      },
-      {
-        "id": "f253939973231917",
-        "title": "Scientists used an AI tool to help identify a cancer cell 'safeguard'",
-        "url": "https://www.techradar.com/ai-platforms-assistants/now-that-we-have-this-framework-we-can-apply-it-to-many-other-questions-scientists-used-a-new-ai-tool-to-map-how-brain-cancer-cells-dodge-treatment-and-found-a-molecular-switch-that-locks-them-in-place",
-        "source": "TechRadar",
-        "lane": "ai",
-        "published_ts": 1796836402000,
-        "summary": "Over one million tumor cells were fed into a custom deep-learning model that helped identify a molecular \"safeguard\" to prevent cells from becoming more aggressive.",
-        "tags": [
-          "ai platforms & assistants",
-          "science"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9376
-      },
-      {
-        "id": "cdba3e5ba385b0e6",
-        "title": "Anthropic tries to block Claude from being used to crack security systems",
-        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "source": "Hacker News",
-        "lane": "ai",
-        "published_ts": 1796835981000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:42"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9416
-      },
-      {
-        "id": "1e8a1ae2e2e37440",
-        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-        "source": "TechCrunch",
-        "lane": "ai",
-        "published_ts": 1796835600000,
-        "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-        "tags": [
-          "startups",
-          "ai",
-          "general catalyst",
-          "exclusive",
-          "a16z",
-          "fig"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6572
-      },
-      {
-        "id": "b1e289d037e99115",
-        "title": "Google’s new AI image generator is getting a kicking on Reddit",
-        "url": "https://www.techradar.com/ai-platforms-assistants/nano-banana-3-is-atrocious-googles-new-ai-image-generator-is-getting-a-kicking-on-reddit-so-i-tested-it-against-chatgpt-images-to-see-if-it-really-is-that-bad",
-        "source": "TechRadar",
-        "lane": "ai",
-        "published_ts": 1796835190000,
-        "summary": "A lot of users on Reddit don't seem to like the new Nano Banana 3 — so I decided to test it against ChatGPT to see which comes out on top.",
-        "tags": [
-          "ai platforms & assistants",
-          "gemini",
-          "chatgpt",
-          "openai"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9315
+        "score": 1.1193
       }
     ],
     "science": [
+      {
+        "id": "5d45690da88bc7fa",
+        "title": "NASA's Mars Odyssey Orbiter Ends 25-Year Mission",
+        "url": "https://science.slashdot.org/story/26/12/10/0449202/nasas-mars-odyssey-orbiter-ends-25-year-mission?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+        "source": "Slashdot",
+        "lane": "science",
+        "published_ts": 1796886000000,
+        "summary": "NASA has ended its Mars Odyssey mission after more than 25 years in orbit around the Red Planet. \"On Dec. 6, the team observed a pressure drop in the spacecraft's propellant tanks that was expected to occur when they were almost out of fuel,\" NASA wrote in the statement. \"The mission now estimates Odyssey has only a day or two of fuel left.\" Space.com reports: NASA's Mars Odyssey spacecraft launch",
+        "tags": [
+          "communications"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.4103
+      },
+      {
+        "id": "1ef31e50b3acc5f5",
+        "title": "HeteroMix: Dominance-Aware Time-Frequency Fusion for Heterogeneous Multivariate Time Series Forecasting",
+        "url": "https://arxiv.org/abs/2612.14203",
+        "source": "arXiv cs.LG",
+        "lane": "science",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.14203v1 Announce Type: new Abstract: In multivariate forecasting, channels may follow different patterns, and the balance between trend and periodic behavior may change over time within a channel. HeteroMix addresses this variation through parallel temporal and spectral forecasts without imposing a fixed additive decomposition. Both branches process channels independently with shared pa",
+        "tags": [
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.357
+      },
+      {
+        "id": "1765ac354623a6bc",
+        "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+        "url": "https://arxiv.org/abs/2612.13758",
+        "source": "arXiv cs.LG",
+        "lane": "science",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.13758v1 Announce Type: new Abstract: Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ observations are sparse and geographically biased. We present PIKA, a compact Physics-Informed Koopman Autoencoder that pr",
+        "tags": [
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2565
+      },
+      {
+        "id": "6f3d93a6b42c0481",
+        "title": "SCALE: Size-Conditioned Approximation of Data Shapley via Local Expansions",
+        "url": "https://arxiv.org/abs/2612.14248",
+        "source": "arXiv cs.LG",
+        "lane": "science",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.14248v1 Announce Type: new Abstract: Data Shapley offers a principled framework for data valuation, but direct computation is prohibitive because it requires retraining models on an exponential number of subsets. Existing methods based on coalition sampling or influence approximations often remain computationally expensive or yield inaccurate estimates. In this paper, we propose \\textsc",
+        "tags": [
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2565
+      },
+      {
+        "id": "d30756f39a2a6816",
+        "title": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
+        "url": "https://arxiv.org/abs/2612.14272",
+        "source": "arXiv cs.LG",
+        "lane": "science",
+        "published_ts": 1796878800000,
+        "summary": "arXiv:2612.14272v1 Announce Type: new Abstract: Protein--ligand affinity ranking is a fundamental task in drug discovery, where candidate molecules are prioritized according to their relative binding affinity for a given target. Recent protein--ligand retrieval models have substantially improved representation learning, yet they all rely on a shared scoring metric across protein targets. This assu",
+        "tags": [
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2565
+      },
       {
         "id": "4d06d84fd55c0061",
         "title": "Italy Strikes Deal With NASA To Build First Home For Humans On the Moon",
@@ -2912,7 +2944,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.3071
+        "score": 1.2207
       },
       {
         "id": "d5f2d2540d56a53e",
@@ -2927,7 +2959,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.3409
+        "score": 1.2523
       },
       {
         "id": "84e7d894a2d233c5",
@@ -2943,7 +2975,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.344
+        "score": 1.2552
       },
       {
         "id": "ca26d5ff00e20f62",
@@ -2958,7 +2990,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2902
+        "score": 1.205
       },
       {
         "id": "55aed21234ed4ef6",
@@ -2973,7 +3005,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9955
+        "score": 0.9297
       },
       {
         "id": "d36d93b8694a5345",
@@ -2988,7 +3020,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2861
+        "score": 1.2011
       },
       {
         "id": "cb2ed7d62b5e8203",
@@ -3003,7 +3035,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2738
+        "score": 1.1896
       },
       {
         "id": "74e7314460cd33f2",
@@ -3016,7 +3048,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 1.2428
+        "score": 1.1607
       },
       {
         "id": "0ef2ff1ea903fc14",
@@ -3036,7 +3068,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.143
+        "score": 1.0675
       },
       {
         "id": "90528ba8ae079ccf",
@@ -3051,7 +3083,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1929
+        "score": 1.1141
       },
       {
         "id": "10cddaba98fe2db7",
@@ -3066,7 +3098,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2495
+        "score": 1.1669
       },
       {
         "id": "a355a8561b735f53",
@@ -3081,7 +3113,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2698
+        "score": 1.1859
       },
       {
         "id": "ed4ffbe748a856b9",
@@ -3101,7 +3133,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1184
+        "score": 1.0445
       },
       {
         "id": "4b660d354434a544",
@@ -3121,7 +3153,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0741
+        "score": 1.0031
       },
       {
         "id": "b6339ff11882b146",
@@ -3136,7 +3168,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0998
+        "score": 1.0271
       },
       {
         "id": "ae3b6eda02fe511f",
@@ -3155,7 +3187,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8926
+        "score": 0.8336
       },
       {
         "id": "ccc57d6eba76cab3",
@@ -3170,7 +3202,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1348
+        "score": 1.0598
       },
       {
         "id": "3b71169d9924031e",
@@ -3188,7 +3220,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8795
+        "score": 0.8214
       },
       {
         "id": "b5045266906c82a9",
@@ -3203,7 +3235,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6736
+        "score": 0.6291
       },
       {
         "id": "80fd376c9dacd87b",
@@ -3218,7 +3250,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5757
+        "score": 0.5377
       },
       {
         "id": "332d9173841dae4c",
@@ -3234,7 +3266,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2653
+        "score": 1.1817
       },
       {
         "id": "e2eecd6f177e86e9",
@@ -3249,7 +3281,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1203
+        "score": 1.0463
       },
       {
         "id": "59252c646c48a260",
@@ -3264,7 +3296,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1167
+        "score": 1.0429
       },
       {
         "id": "5d87db5ad1fb2b5f",
@@ -3282,7 +3314,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0879
+        "score": 1.016
       },
       {
         "id": "40d9e000513850d1",
@@ -3297,7 +3329,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.092
+        "score": 1.0198
       },
       {
         "id": "f8833fd42905d83a",
@@ -3314,7 +3346,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9827
+        "score": 0.9177
       },
       {
         "id": "4ba4b9ff63369b29",
@@ -3330,7 +3362,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0569
+        "score": 0.9871
       },
       {
         "id": "9a6edce861831d9e",
@@ -3345,7 +3377,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6331
+        "score": 0.5913
       },
       {
         "id": "ba22fb3984c01ae0",
@@ -3361,7 +3393,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.059
+        "score": 0.989
       },
       {
         "id": "140bc5a1e68684b5",
@@ -3374,7 +3406,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9989
+        "score": 0.9329
       },
       {
         "id": "13e28bdc13507292",
@@ -3392,7 +3424,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.718
+        "score": 0.6705
       },
       {
         "id": "226e60053633f269",
@@ -3407,7 +3439,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7142
+        "score": 0.667
       },
       {
         "id": "6d444ff0abe8abb2",
@@ -3423,7 +3455,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9153
+        "score": 0.8549
       },
       {
         "id": "d7c26c5a1f750f38",
@@ -3441,7 +3473,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8475
+        "score": 0.7915
       },
       {
         "id": "66fc9b2be4f23944",
@@ -3456,7 +3488,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8475
+        "score": 0.7915
       },
       {
         "id": "1440aba92f14ce25",
@@ -3472,7 +3504,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8475
+        "score": 0.7915
       },
       {
         "id": "b74a6b69aaffcacb",
@@ -3488,7 +3520,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8475
+        "score": 0.7915
       },
       {
         "id": "6448d19b75dd7879",
@@ -3503,7 +3535,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.818
+        "score": 0.764
       },
       {
         "id": "8de019ccfd381845",
@@ -3520,7 +3552,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7918
+        "score": 0.7394
       },
       {
         "id": "c10b48c7cdcccef0",
@@ -3533,7 +3565,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9105
+        "score": 0.8503
       },
       {
         "id": "2be5197409e60a2b",
@@ -3546,7 +3578,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9105
+        "score": 0.8503
       },
       {
         "id": "19ad959714808bc1",
@@ -3559,7 +3591,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9105
+        "score": 0.8503
       },
       {
         "id": "e3e8a7afdb9b5f7d",
@@ -3572,7 +3604,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.9105
+        "score": 0.8503
       },
       {
         "id": "ab86e382adab9153",
@@ -3585,7 +3617,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.8431
+        "score": 0.7873
       },
       {
         "id": "b49bfdff55c4cbfa",
@@ -3598,7 +3630,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.8431
+        "score": 0.7873
       },
       {
         "id": "90f9ef2c0ff1baf4",
@@ -3617,7 +3649,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.5474
+        "score": 0.5113
       },
       {
         "id": "1814316e54139586",
@@ -3632,7 +3664,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.5945
+        "score": 0.5552
       },
       {
         "id": "5833c31c942af15a",
@@ -3647,7 +3679,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7922
+        "score": 0.7398
       },
       {
         "id": "f0e40f3729b659bd",
@@ -3662,7 +3694,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7821
+        "score": 0.7304
       },
       {
         "id": "617ed027426b19a8",
@@ -3677,7 +3709,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7796
+        "score": 0.7281
       },
       {
         "id": "0abda104017d8d15",
@@ -3692,7 +3724,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7746
+        "score": 0.7234
       },
       {
         "id": "a7e3dc833ebaff81",
@@ -3712,7 +3744,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.6706
+        "score": 0.6263
       },
       {
         "id": "44245e6dd4c4b2b0",
@@ -3727,7 +3759,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.6836
+        "score": 0.6384
       },
       {
         "id": "506ecb66ae841744",
@@ -3742,7 +3774,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7358
+        "score": 0.6872
       },
       {
         "id": "54db7df8f8859321",
@@ -3757,88 +3789,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7264
-      },
-      {
-        "id": "272f625d2620789c",
-        "title": "Laser experiments reveal uneven ion heating as a space-like shock forms in plasma",
-        "url": "https://phys.org/news/2026-12-laser-reveal-uneven-ion-space.html",
-        "source": "Phys.org",
-        "lane": "science",
-        "published_ts": 1796752804000,
-        "summary": "A collaborative research group led by Professor Ryo Yamazaki of the Department of Physical Sciences, Faculty of Science and Engineering, Aoyama Gakuin University, used high-power lasers to investigate the formation of supercritical magnetized collisionless shocks in space plasmas. The group identified the interface between two distinct plasmas and obtained spatially resolved measurements of ion te",
-        "tags": [
-          "general physics"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7195
-      },
-      {
-        "id": "df2b8ba7f5943efb",
-        "title": "NYT sues SpaceX over copyright infringement",
-        "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
-        "source": "Engadget",
-        "lane": "science",
-        "published_ts": 1796752380000,
-        "summary": "The suit claims that Grok \"recites Times content verbatim.\"",
-        "tags": [
-          "ai"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.4588
-      },
-      {
-        "id": "e48c73e094f9ad4c",
-        "title": "Single laser enables a three-user quantum network on a 79-mile fiber loop",
-        "url": "https://phys.org/news/2026-12-laser-enables-user-quantum-network.html",
-        "source": "Phys.org",
-        "lane": "science",
-        "published_ts": 1796751611000,
-        "summary": "Researchers have demonstrated a three-user quantum key distribution (QKD) network spanning 127 km (79 miles) of optical fiber without the need for complex stabilization techniques used in earlier systems. The advance simplifies the technology needed to build practical, long-distance quantum networks while also reducing barriers related to cost, ease of use and scalability.",
-        "tags": [
-          "quantum physics"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7149
-      },
-      {
-        "id": "a3cef4016e05d881",
-        "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
-        "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
-        "source": "Ars Technica Science",
-        "lane": "science",
-        "published_ts": 1796748755000,
-        "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
-        "tags": [
-          "science",
-          "earth science",
-          "geology",
-          "magma",
-          "toba",
-          "volcanoes"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5113
-      },
-      {
-        "id": "f640627a66cd4e44",
-        "title": "Plasma physics progress towards fusion energy",
-        "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-        "source": "Hacker News",
-        "lane": "science",
-        "published_ts": 1796745897000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:64"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7138
+        "score": 0.6784
       }
     ]
   },
