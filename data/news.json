@@ -1,7 +1,334 @@
 {
-  "generated_at": "2026-12-15T07:40:55.190810+00:00",
+  "generated_at": "2026-12-15T12:45:14.044872+00:00",
   "lanes": {
     "gadgets": [
+      {
+        "id": "27aefa0f14bc16e1",
+        "title": "iCloud Private Relay bug returns with the release of iOS 27.3",
+        "url": "https://www.techradar.com/phones/ios/psa-ios-27-3-has-reportedly-broken-icloud-private-relay",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1797338434000,
+        "summary": "iCloud Private Relay is reportedly now leaking the IP addresses of users who've updated to iOS 27.3.",
+        "tags": [
+          "ios",
+          "phones"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0609
+      },
+      {
+        "id": "f610af0fb6902457",
+        "title": "Android's battery usage menu misses the things that drain your phone most",
+        "url": "https://www.makeuseof.com/improve-android-battery-life-tips/",
+        "source": "MakeUseOf",
+        "lane": "gadgets",
+        "published_ts": 1797337815000,
+        "summary": "It's not just apps that are to blame for battery drain.",
+        "tags": [
+          "android",
+          "android tips",
+          "battery life"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0479
+      },
+      {
+        "id": "0ec2330e9d521fcc",
+        "title": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%",
+        "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
+        "source": "Tom's Hardware",
+        "lane": "gadgets",
+        "published_ts": 1797336882000,
+        "summary": "A new version of the Xbox app for PC, released to Xbox Insider testers, has been rewritten in Rust to reportedly improve memory usage by up to 70%.",
+        "tags": [
+          "windows",
+          "software",
+          "operating systems"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1759
+      },
+      {
+        "id": "ec3c7ffc95e9a6e6",
+        "title": "BuddySIM eSIM review",
+        "url": "https://www.techradar.com/pro/buddysim-esim-review",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1797336300000,
+        "summary": "BuddySIM combines affordable international data plans with extensive global coverage and reliable customer support. We put its features, pricing, and connectivity to the test to see how it stacks up against established eSIM providers.",
+        "tags": [
+          "pro"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0489
+      },
+      {
+        "id": "627a54ae4a7f77d8",
+        "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+        "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+        "source": "The Verge",
+        "lane": "gadgets",
+        "published_ts": 1797336000000,
+        "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible. Insta360's new Toast is similar to Aura's recently launched 10-inch Aura Ink digital photo frame, […]",
+        "tags": [
+          "gadgets",
+          "news",
+          "tech"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 0.9757
+      },
+      {
+        "id": "a5d81ad1f677e032",
+        "title": "ESPHome has bad news for nearly half of its installed devices",
+        "url": "https://www.makeuseof.com/esphome-has-bad-news-for-nearly-half-of-its-installed-devices/",
+        "source": "MakeUseOf",
+        "lane": "gadgets",
+        "published_ts": 1797335776000,
+        "summary": "ESP8266 boards still connect on mixed WPA2/WPA3 networks, but a router set to WPA3-only will shut them out.",
+        "tags": [
+          "security",
+          "esp32",
+          "smart home",
+          "router"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 0.9598
+      },
+      {
+        "id": "ab54254dec5f841b",
+        "title": "Meta fined $295 million for boxing out French ad company",
+        "url": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
+        "source": "Engadget",
+        "lane": "gadgets",
+        "published_ts": 1797335342000,
+        "summary": "France's antitrust regulator found it intentionally blocked access to a local ad-verification company.",
+        "tags": [
+          "news"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.6914
+      },
+      {
+        "id": "6ac98698934e86df",
+        "title": "The office that can talk back",
+        "url": "https://www.techradar.com/pro/the-office-that-can-talk-back",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1797334695000,
+        "summary": "Connected systems could improve workplace comfort and convenience while preserving employee privacy, choice and control.",
+        "tags": [
+          "pro"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0399
+      },
+      {
+        "id": "8d85e0adfad3b78c",
+        "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
+        "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
+        "source": "Tom's Hardware",
+        "lane": "gadgets",
+        "published_ts": 1797334500000,
+        "summary": "Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.",
+        "tags": [
+          "dram",
+          "pc components",
+          "ram"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.161
+      },
+      {
+        "id": "32db32592d74ed9c",
+        "title": "I accidentally broke half my laptop, and it turned out to be the best thing to ever happen to it",
+        "url": "https://www.makeuseof.com/accidentally-broke-laptop-and-turned-out-to-be-the-best-thing-ever/",
+        "source": "MakeUseOf",
+        "lane": "gadgets",
+        "published_ts": 1797334217000,
+        "summary": "An unexpected, but welcome surprise.",
+        "tags": [
+          "productivity",
+          "dell"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7615
+      },
+      {
+        "id": "f1ab1ffb1ed4d931",
+        "title": "Google Meet is fixing one of its biggest dark mode issues — new controls it should remove a blinding problem for many users",
+        "url": "https://www.techradar.com/pro/google-meet-is-fixing-one-of-its-biggest-dark-mode-issues-new-controls-it-should-remove-a-blinding-problem-for-many-users",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1797333900000,
+        "summary": "Google Meet is getting a new dark mode option and I couldn't be happier.",
+        "tags": [
+          "pro",
+          "video conferencing",
+          "software",
+          "software & services",
+          "computing",
+          "internet"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0355
+      },
+      {
+        "id": "7ca3c0ef76e431a7",
+        "title": "Elgato's Stream Deck XL is a great holiday gift with $50 off",
+        "url": "https://www.tomshardware.com/peripherals/elgatos-stream-deck-xl-is-a-great-holiday-gift-with-usd50-off-this-32-key-lcd-macro-pad-is-now-only-usd199",
+        "source": "Tom's Hardware",
+        "lane": "gadgets",
+        "published_ts": 1797333540000,
+        "summary": "Elgato's Stream Deck is enjoying a $50 discount at B&H Photo. Pick up the Stream Deck XL for the holidays for only $199.",
+        "tags": [
+          "peripherals"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1551
+      },
+      {
+        "id": "1b9a763711956694",
+        "title": "Why apprenticeships are building the future of IT jobs",
+        "url": "https://www.techradar.com/pro/why-apprenticeships-are-building-the-future-of-it-jobs",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1797333404000,
+        "summary": "How apprenticeships are building the future of IT infrastructure and support",
+        "tags": [
+          "pro"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0327
+      },
+      {
+        "id": "d2d8740a23c18b40",
+        "title": "New Look Christmas orders hit after cyberattack shuts down website and app",
+        "url": "https://www.techradar.com/pro/security/new-look-christmas-orders-hit-after-cyberattack-shuts-down-website-and-app",
+        "source": "TechRadar",
+        "lane": "gadgets",
+        "published_ts": 1797333015000,
+        "summary": "New Look is now investigating claims of a breach, having been forced to shut down both its website and app.",
+        "tags": [
+          "security",
+          "cyber security",
+          "computing security",
+          "pro",
+          "computing"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0306
+      },
+      {
+        "id": "9703c60bc8d49791",
+        "title": "Save almost $400 on this 1440p gaming PC with an RTX 5060 Ti 16GB and 32GB DDR5",
+        "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-almost-usd400-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-and-32gb-ddr5-liquid-cooled-abs-machine-ships-with-an-exclusive-intel-cpu-and-a-1tb-ssd-for-usd1-804",
+        "source": "Tom's Hardware",
+        "lane": "gadgets",
+        "published_ts": 1797331983000,
+        "summary": "You can save $395 on this ABS gaming PC with a 20-core Intel CPU, an Nvidia GeForce RTX 5060 Ti 16GB, a 1TB SSD, and 32GB of DDR5 RAM, now only $1,804.99.",
+        "tags": [
+          "gaming pcs",
+          "desktops"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1455
+      },
+      {
+        "id": "d8e1fa9399c8a19b",
+        "title": "Indiana school district closes for two days after cyberattack knocks out heating and Wi-Fi",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/indiana-school-district-closes-for-two-days-after-cyberattack-knocks-out-heating-and-wi-fi-and-another-school-followed-shortly-after",
+        "source": "Tom's Hardware",
+        "lane": "gadgets",
+        "published_ts": 1797330900000,
+        "summary": "Another southern Indiana school suffered from a similar problem shortly after.",
+        "tags": [
+          "cybersecurity",
+          "tech industry"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1389
+      },
+      {
+        "id": "331e83b3154a1ed8",
+        "title": "14-year-old OCZ Vertex 3 SSD still reports 100% health after 33.3TB of data written",
+        "url": "https://www.tomshardware.com/pc-components/ssds/14-year-old-ocz-vertex-3-ssd-still-reports-100-percent-health-after-33-3tb-of-data-written-25nm-mlc-flash-has-used-less-than-5-percent-of-its-rated-endurance",
+        "source": "Tom's Hardware",
+        "lane": "gadgets",
+        "published_ts": 1797329100000,
+        "summary": "After 14 years and 33TB of written data, a vintage OCZ Vertex 3 240GB SSD still shows 100% health in CrystalDiskInfo, long after OCZ went bankrupt.",
+        "tags": [
+          "ssds",
+          "pc components",
+          "storage"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.128
+      },
+      {
+        "id": "08e5b975c6cf5f8e",
+        "title": "Cellular messages have patterns that standard measures can miss",
+        "url": "https://phys.org/news/2026-12-cellular-messages-patterns-standard.html",
+        "source": "Phys.org",
+        "lane": "gadgets",
+        "published_ts": 1797328805000,
+        "summary": "Cells receive and respond to messages from other cells in the form of chemical signals to help control their activities. They process this information despite the noisy and unpredictable nature of the molecular networks involved in conveying the signals. Just as a phone call cannot convey a message correctly to the other party in a noisy environment, it is usually important to consider how much of",
+        "tags": [
+          "cell & molecular biology"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2092
+      },
+      {
+        "id": "f2ccc1100fee45b6",
+        "title": "Star Trek chief Alex Kurtzman officially steps down",
+        "url": "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/",
+        "source": "Engadget",
+        "lane": "gadgets",
+        "published_ts": 1797328025000,
+        "summary": "Alex Kurtzman, who has overseen almost all of Star Trek's streaming era, is out.",
+        "tags": [
+          "news",
+          "tv & movies"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.6649
+      },
+      {
+        "id": "6ebd95a0718bdc12",
+        "title": "Six Years After Launch, AirPods Max Retain Their Original Design",
+        "url": "https://www.macrumors.com/2026/12/15/airpods-max-launched-six-years-ago/",
+        "source": "Mac Rumors",
+        "lane": "gadgets",
+        "published_ts": 1797325210000,
+        "summary": "Apple's AirPods Max launched six years ago today, introducing an over-ear headphone design that remains largely unchanged despite two subsequent hardware updates. The first deliveries and in-store availability began on Tuesday, December 15, 2020, one week after Apple announced the headphones and opened orders. Priced at $549, the AirPods Max were Apple's first own-brand entry into the high-end ove",
+        "tags": [
+          "airpods max"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2559
+      },
       {
         "id": "6c5697247f2c9a24",
         "title": "Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to Microsoft's rate (Julie Bort/TechCrunch)",
@@ -13,7 +340,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.8727
+        "score": 0.7915
       },
       {
         "id": "2c305704da78295d",
@@ -28,7 +355,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0286
+        "score": 0.9329
       },
       {
         "id": "111d09ecadb2ba47",
@@ -47,7 +374,55 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1878
+        "score": 1.0773
+      },
+      {
+        "id": "209417f7063f2af7",
+        "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+        "url": "https://arxiv.org/abs/2612.19411",
+        "source": "arXiv cs.AI",
+        "lane": "gadgets",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19411v1 Announce Type: new Abstract: Reward curves over training updates hide the systems cost of reinforcement learning (RL) post-training. This cost depends on the algorithm, rollout schedule, and token work the evolving policy generates. We measure this cost in 243 Qwen3 runs at 0.6B, 1.7B, and 4B parameters. We cross PPO, GRPO, and DAPO with synchronous, tail batching, and SortedRL ",
+        "tags": [
+          "cs.ai",
+          "cs.dc",
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2209
+      },
+      {
+        "id": "75bbc3ca6a62e81c",
+        "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+        "url": "https://arxiv.org/abs/2612.19228",
+        "source": "arXiv cs.AI",
+        "lane": "gadgets",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and",
+        "tags": [
+          "cs.ai"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1305
+      },
+      {
+        "id": "fe45d16b9d1e78c5",
+        "title": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+        "url": "https://arxiv.org/abs/2612.19580",
+        "source": "arXiv cs.AI",
+        "lane": "gadgets",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19580v1 Announce Type: new Abstract: Organisations increasingly specialise small language models (SLMs) for domain tasks, but before any training they must decide whether to fine-tune at all, which adaptation method to use, which base model to adapt and which hyperparameters to train with. Existing work answers these questions separately, often needs to train or evaluate every candidate",
+        "tags": [
+          "cs.ai",
+          "cs.cl"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1305
       },
       {
         "id": "edd6552a49b6e08a",
@@ -63,7 +438,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0042
+        "score": 0.9108
       },
       {
         "id": "7bce66071491ceaa",
@@ -83,7 +458,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9958
+        "score": 0.9032
       },
       {
         "id": "ab0cc895e6096253",
@@ -100,7 +475,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9721
+        "score": 0.8816
       },
       {
         "id": "61223a70af326ed4",
@@ -118,7 +493,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1241
+        "score": 1.0195
       },
       {
         "id": "f5abcde20b24cd17",
@@ -135,7 +510,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.625
+        "score": 0.5669
       },
       {
         "id": "8d0dcd7fddf4a45c",
@@ -153,7 +528,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1064
+        "score": 1.0035
       },
       {
         "id": "b0225a40e783b064",
@@ -169,7 +544,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1036
+        "score": 1.001
       },
       {
         "id": "9f686866f7ec45c2",
@@ -184,7 +559,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9254
+        "score": 0.8393
       },
       {
         "id": "905b2b40bd62c49a",
@@ -199,7 +574,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6131
+        "score": 0.556
       },
       {
         "id": "616a046630b58a63",
@@ -214,7 +589,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.08
+        "score": 0.9796
       },
       {
         "id": "a2288eee0598a205",
@@ -230,7 +605,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6072
+        "score": 0.5507
       },
       {
         "id": "175aef4da0ec1b62",
@@ -245,7 +620,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8798
+        "score": 0.7979
       },
       {
         "id": "40665c109b18d196",
@@ -261,7 +636,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.069
+        "score": 0.9695
       },
       {
         "id": "dc302a1eefb88924",
@@ -280,7 +655,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8455
+        "score": 0.7668
       },
       {
         "id": "4f310c907066db52",
@@ -297,7 +672,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0616
+        "score": 0.9628
       },
       {
         "id": "a766b04e6962b2a8",
@@ -312,7 +687,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8989
+        "score": 0.8153
       },
       {
         "id": "57ebcad636ff86ba",
@@ -327,7 +702,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5956
+        "score": 0.5402
       },
       {
         "id": "e300f341e45dd745",
@@ -342,7 +717,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0545
+        "score": 0.9564
       },
       {
         "id": "841d157ef682ec30",
@@ -360,7 +735,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0375
+        "score": 0.9409
       },
       {
         "id": "6a800dacaf70e78e",
@@ -375,7 +750,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.835
+        "score": 0.7573
       },
       {
         "id": "7b66d987cdf776f5",
@@ -394,7 +769,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6424
+        "score": 0.5827
       },
       {
         "id": "bd0ad8a3de36863d",
@@ -409,7 +784,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.8265
+        "score": 0.7496
       },
       {
         "id": "970061ebbee56fdc",
@@ -429,7 +804,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0049
+        "score": 0.9114
       },
       {
         "id": "6b4efd2450195ea8",
@@ -445,7 +820,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9483
+        "score": 0.8601
       },
       {
         "id": "873b6249bbf77d50",
@@ -464,7 +839,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9445
+        "score": 0.8566
       },
       {
         "id": "14eb5788158e4369",
@@ -482,7 +857,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6288
+        "score": 0.5703
       },
       {
         "id": "e41526ca93b37b16",
@@ -497,7 +872,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5568
+        "score": 0.505
       },
       {
         "id": "eb34627ae582c95d",
@@ -512,7 +887,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9838
+        "score": 0.8923
       },
       {
         "id": "a4350efd8a32fcc2",
@@ -528,7 +903,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5515
+        "score": 0.5002
       },
       {
         "id": "a01d005872e2463c",
@@ -543,7 +918,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0222
+        "score": 0.9271
       },
       {
         "id": "8db61e650a18e18a",
@@ -560,7 +935,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6052
+        "score": 0.5489
       },
       {
         "id": "c6bd833ec8d56539",
@@ -575,7 +950,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6355
+        "score": 0.5764
       },
       {
         "id": "2ad104b31fbc5617",
@@ -592,7 +967,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6121
+        "score": 0.5551
       },
       {
         "id": "6e640946677ac168",
@@ -609,393 +984,265 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5945
-      },
-      {
-        "id": "7319a76100328694",
-        "title": "Modder builds functioning PS2 emulator inside GTA 6's in-game console",
-        "url": "https://www.tomshardware.com/video-games/console-gaming/modder-runs-a-ps2-emulator-inside-gta-6s-in-game-console-gta-vice-city-stories-is-among-the-games-you-can-play-on-jasons-tv",
-        "source": "Tom's Hardware",
-        "lane": "gadgets",
-        "published_ts": 1797267307000,
-        "summary": "The mod lets you play various PS2 games without ever exiting GTA 6.",
-        "tags": [
-          "console gaming",
-          "video games"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8937
-      },
-      {
-        "id": "f49d3ed631b430d8",
-        "title": "Meta Says Technical Issue Caused Outage for Facebook, Instagram, WhatsApp",
-        "url": "https://www.cnet.com/news/social-media/meta-outage-facebook-instagram-whatsapp/",
-        "source": "CNET",
-        "lane": "gadgets",
-        "published_ts": 1797267008000,
-        "summary": "Platforms were down for tends of thousands of people around the globe Monday morning.",
-        "tags": [
-          "social media"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6161
-      },
-      {
-        "id": "ea4390d1a43a1b70",
-        "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
-        "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
-        "source": "TechCrunch",
-        "lane": "gadgets",
-        "published_ts": 1797265298000,
-        "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
-        "tags": [
-          "apps",
-          "media & entertainment",
-          "iphone",
-          "iphone duo",
-          "ipod"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5569
-      },
-      {
-        "id": "62ff83f41bb54222",
-        "title": "You can make your MacBook pointer easier to see with just a few clicks",
-        "url": "https://www.engadget.com/2339455/make-macbook-pointer-easier-to-see/",
-        "source": "Engadget",
-        "lane": "gadgets",
-        "published_ts": 1797264900000,
-        "summary": "Your Mac has a built-in tool to change how your cursor looks, plus a few other neat tricks.",
-        "tags": [
-          "apple"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.523
-      },
-      {
-        "id": "865ce5881c09cfc5",
-        "title": "Honor Magic 9 Pro Max review: lights, camera, battery!",
-        "url": "https://www.techradar.com/phones/honor-phones/honor-magic-9-pro-max-review",
-        "source": "TechRadar",
-        "lane": "gadgets",
-        "published_ts": 1797264627000,
-        "summary": "With the Magic 9 Pro Max, Honor has mixed up its flagship design and gone big with video and battery life.",
-        "tags": [
-          "honor phones",
-          "android",
-          "phones"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8513
-      },
-      {
-        "id": "fc2a199c8c4f15a8",
-        "title": "These 3 apps fixed the basic features my Pixel was missing",
-        "url": "https://www.androidpolice.com/use-these-apps-for-missing-pixel-features/",
-        "source": "Android Police",
-        "lane": "gadgets",
-        "published_ts": 1797264010000,
-        "summary": "Making the 'pure' Pixel experience actually complete",
-        "tags": [
-          "android",
-          "android apps",
-          "applications",
-          "operating systems"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9243
-      },
-      {
-        "id": "cbf833a5e1fd8125",
-        "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
-        "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-        "source": "The Verge",
-        "lane": "gadgets",
-        "published_ts": 1797263979000,
-        "summary": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or […]",
-        "tags": [
-          "deals",
-          "gadgets",
-          "verge shopping"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7319
-      },
-      {
-        "id": "5d2382eb601e04a8",
-        "title": "Don't replace your slow laptop yet – do this instead",
-        "url": "https://www.engadget.com/2339426/slow-laptop-dont-replace-do-this-instead/",
-        "source": "Engadget",
-        "lane": "gadgets",
-        "published_ts": 1797263100000,
-        "summary": "There are a few things to try before officially deciding that your laptop is done.",
-        "tags": [
-          "laptops"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.518
-      },
-      {
-        "id": "565cdca12b49c6ee",
-        "title": "Attackers use ARTEX to crack Microsoft IIS zero day and access US government servers",
-        "url": "https://www.techradar.com/pro/security/attackers-use-artex-to-crack-microsoft-iis-zero-day-and-access-us-government-servers",
-        "source": "TechRadar",
-        "lane": "gadgets",
-        "published_ts": 1797262800000,
-        "summary": "As exploitation of NemesIIS continues, hackers find more similar bugs.",
-        "tags": [
-          "security",
-          "cyber security",
-          "computing security",
-          "pro",
-          "computing"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7806
-      },
-      {
-        "id": "794acce8f5aa5640",
-        "title": "Keep On Roaming eSIM review",
-        "url": "https://www.techradar.com/pro/keep-on-roaming-esim-review",
-        "source": "TechRadar",
-        "lane": "gadgets",
-        "published_ts": 1797262455000,
-        "summary": "Keep On Roaming offers eSIM packages in 190+ destinations. Learn its pricing, pros and cons, and what differentiates it from the competition.",
-        "tags": [
-          "pro"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7791
-      },
-      {
-        "id": "9a5e9bba86b4c65b",
-        "title": "Campfire Audio's trio of new releases lands, and top of the tree is the Solaris: Eclipse IEMs",
-        "url": "https://www.techradar.com/audio/earbuds-airpods/campfire-audio-just-released-the-most-beautiful-iems-ive-ever-seen-plus-a-tiny-portable-headphone-dac-with-an-oled-screen",
-        "source": "TechRadar",
-        "lane": "gadgets",
-        "published_ts": 1797261425000,
-        "summary": "Just when you thought Campfire's earbuds couldn't get any more gorgeous, the Solaris: Eclipse come along",
-        "tags": [
-          "earbuds & airpods",
-          "headphones",
-          "dacs",
-          "audio",
-          "hi-fi"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7748
-      },
-      {
-        "id": "054515cfa8defab0",
-        "title": "First Love is the most charming synth I’ve played in a long time",
-        "url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
-        "source": "The Verge",
-        "lane": "gadgets",
-        "published_ts": 1797260400000,
-        "summary": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems almost friendly, which is kind of the point. The appropriately named First Love is pitched as a decent option for […]",
-        "tags": [
-          "entertainment",
-          "gadgets",
-          "hands-on",
-          "music",
-          "reviews",
-          "tech"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.718
-      },
-      {
-        "id": "99b9aa755806fd97",
-        "title": "Nothing Ear (note) review: Great case, unfinished software",
-        "url": "https://www.engadget.com/2344950/nothing-ear-note-review/",
-        "source": "Engadget",
-        "lane": "gadgets",
-        "published_ts": 1797260400000,
-        "summary": "Nothing's note-taking earbuds are let down by the company's half-baked app.",
-        "tags": [
-          "headphones"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5514
-      },
-      {
-        "id": "7c254e08186526c8",
-        "title": "Jobhunters stay quiet after falling for online scams — but speaking up could actually have a huge effect",
-        "url": "https://www.techradar.com/pro/security/jobhunters-stay-quiet-after-falling-for-online-scams-but-speaking-up-could-actually-have-a-huge-effect",
-        "source": "TechRadar",
-        "lane": "gadgets",
-        "published_ts": 1797257400000,
-        "summary": "One in two workers feel embarrassed to admit they've fallen victim, but recruiters like to see applicants verify legitimacy.",
-        "tags": [
-          "security",
-          "pro"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7583
-      },
-      {
-        "id": "a6814e042d6f370b",
-        "title": "How to block spam emails with email aliases in Proton Mail",
-        "url": "https://www.androidpolice.com/my-inbox-is-spam-free-now-thanks-to-one-proton-mail-trick/",
-        "source": "Android Police",
-        "lane": "gadgets",
-        "published_ts": 1797255910000,
-        "summary": "I stop the spam before it reaches my inbox",
-        "tags": [
-          "proton mail",
-          "proton",
-          "best reads",
-          "productivity",
-          "android police's best reads"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8851
-      },
-      {
-        "id": "611a9608b8bab7de",
-        "title": "How to clear the browsing history on your Amazon account (and why you should)",
-        "url": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
-        "source": "Engadget",
-        "lane": "gadgets",
-        "published_ts": 1797255900000,
-        "summary": "You can also temporarily pause the tracking tools or turn them off completely.",
-        "tags": [
-          "amazon"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.4985
-      },
-      {
-        "id": "3da3482d444ec898",
-        "title": "What happens to subscription accounts when the owner dies?",
-        "url": "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/",
-        "source": "Engadget",
-        "lane": "gadgets",
-        "published_ts": 1797254100000,
-        "summary": "If you're handling a loved one's affairs, find out what happens to their subscription accounts after death and how to stop charges you shouldn't be paying.",
-        "tags": [
-          "apps"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.4937
-      },
-      {
-        "id": "4824ba4b072b053f",
-        "title": "A massive Microsoft Azure outage saw hundreds of flights cancelled and businesses hit",
-        "url": "https://www.techradar.com/pro/a-massive-microsoft-azure-outage-saw-hundreds-of-flights-cancelled-and-businesses-hit",
-        "source": "TechRadar",
-        "lane": "gadgets",
-        "published_ts": 1797253500000,
-        "summary": "Microsoft Azure services were impacted for up to 11 hours and 10 minutes after a bad configuration change impacted its software.",
-        "tags": [
-          "pro"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8021
-      },
-      {
-        "id": "66e314fb19502628",
-        "title": "iPad-Drawn Christmas Baubles Light Up Battersea Power Station",
-        "url": "https://www.macrumors.com/2026/12/14/apple-battersea-projections-now-live-london/",
-        "source": "Mac Rumors",
-        "lane": "gadgets",
-        "published_ts": 1797252555000,
-        "summary": "iPad-drawn Christmas baubles are now on display at Battersea Power Station in London. Designs submitted to Apple by people across the UK form the Christmas trees on the landmark's chimneys and wash towers. As previously announced, the projections run nightly from 5 p.m. to 10:30 p.m. through December 21. Submissions close at 11:59 p.m. UK time on December 17. If your design is selected, check in o",
-        "tags": [
-          "no linkback"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8693
-      },
-      {
-        "id": "ac39edc525fdbca1",
-        "title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon",
-        "url": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
-        "source": "Tom's Hardware",
-        "lane": "gadgets",
-        "published_ts": 1797251199000,
-        "summary": "Sapphire Japan has dropped a heavy hint to suggest that its Radeon graphics card prices are set to rise again soon.",
-        "tags": [
-          "gpus",
-          "pc components"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8199
-      },
-      {
-        "id": "2332a0ab9f0847fa",
-        "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
-        "url": "https://clackety.hunvreus.workers.dev/",
-        "source": "Hacker News",
-        "lane": "gadgets",
-        "published_ts": 1797250772000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:41"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9042
-      },
-      {
-        "id": "6d5aaa4584f72afd",
-        "title": "Your phone's clock is doing more work than you think",
-        "url": "https://www.makeuseof.com/how-your-phone-clock-keeps-time/",
-        "source": "MakeUseOf",
-        "lane": "gadgets",
-        "published_ts": 1797249616000,
-        "summary": "I messed with the time on my phone and discovered just how many apps have trust issues.",
-        "tags": [
-          "technology explained",
-          "android tips",
-          "smartphone",
-          "smartphone tips"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.534
-      },
-      {
-        "id": "f4347c4657aa9bd6",
-        "title": "Corsair accidentally sends customer $658 worth of RAM instead of $50 light enhancement kit",
-        "url": "https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot",
-        "source": "Tom's Hardware",
-        "lane": "gadgets",
-        "published_ts": 1797248747000,
-        "summary": "A Reddit user originally ordered $50 of RGB lights for RAM slots from Corsair, but got the real deal instead as RAM prices stay ludicrous",
-        "tags": [
-          "ddr5",
-          "pc components",
-          "ram",
-          "dram"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8092
+        "score": 0.5392
       }
     ],
     "innovation": [
+      {
+        "id": "d8ee077fa1c3b85d",
+        "title": "EU member countries vote to approve Tesla's Assisted Driving rollout, removing a regulatory hurdle; a Dutch regulator granted provisional approval in April (Laura Malsch/Bloomberg)",
+        "url": "https://www.techmeme.com/261215/p18#a261215p18",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1797336903000,
+        "summary": "Laura Malsch / Bloomberg: EU member countries vote to approve Tesla's Assisted Driving rollout, removing a regulatory hurdle; a Dutch regulator granted provisional approval in April — European Union member states backed a proposal clearing the way for Tesla Inc. to roll out assisted-driving technology across the 27-nation bloc …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7131
+      },
+      {
+        "id": "f815a2afd8a4df0d",
+        "title": "Nvidia's shares closed down 3.1% to $123.62 on Monday, the lowest close since May 2025 and erasing all the gains from Jensen Huang's return on November 23 (Shikhar Gupta/CNBC)",
+        "url": "https://www.techmeme.com/261215/p17#a261215p17",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1797336301000,
+        "summary": "Shikhar Gupta / CNBC: Nvidia's shares closed down 3.1% to $123.62 on Monday, the lowest close since May 2025 and erasing all the gains from Jensen Huang's return on November 23 — Nvidia shares fell 3.1% to close at $123.62 on Monday, the lowest close since May 2025, wiping out all the gains since …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7108
+      },
+      {
+        "id": "ddbbec3648e88d55",
+        "title": "Microsoft hotpatches a hotpatch again",
+        "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+        "source": "The Register",
+        "lane": "innovation",
+        "published_ts": 1797336120000,
+        "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a restart",
+        "tags": [
+          "os platforms"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2944
+      },
+      {
+        "id": "d3fe792513e26ebc",
+        "title": "Skip Waiting for Toasted Bread with a 12 kW Toaster",
+        "url": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
+        "source": "Hackaday",
+        "lane": "innovation",
+        "published_ts": 1797336042000,
+        "summary": "As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to …read more",
+        "tags": [
+          "cooking hacks",
+          "lifehacks",
+          "appliances",
+          "toasters"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.3308
+      },
+      {
+        "id": "a649d010632172cb",
+        "title": "Apple Music wants you to sing out on camera with Apple Music Selfie Sing in iOS 27.3",
+        "url": "https://www.techradar.com/audio/apple-music/forget-siri-recap-and-live-rewind-get-ready-to-laugh-like-its-2004-and-you-just-tried-skype-with-selfie-sing-on-apple-music-in-ios-27-3",
+        "source": "TechRadar",
+        "lane": "innovation",
+        "published_ts": 1797335138000,
+        "summary": "Worried our tech seems hellbent on constant vocal surveillance? Teach it a lesson it won't forget: sing out, Louise!",
+        "tags": [
+          "apple music",
+          "audio streaming",
+          "audio"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.0424
+      },
+      {
+        "id": "8973876879c31c9b",
+        "title": "Principles of Loop Engineering",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/",
+        "source": "Hacker News",
+        "lane": "innovation",
+        "published_ts": 1797334541000,
+        "summary": "",
+        "tags": [
+          "hn",
+          "points:66"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2835
+      },
+      {
+        "id": "1d77004ab20a6010",
+        "title": "Filing: Shuwei \"Sam\" Shao, whom the DOJ accused last week of smuggling Nvidia chips into China on behalf of Megaspeed, resigns from Jiangsu Lettall Electronic (Mark Anderson/Bloomberg)",
+        "url": "https://www.techmeme.com/261215/p14#a261215p14",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1797333901000,
+        "summary": "Mark Anderson / Bloomberg: Filing: Shuwei “Sam” Shao, whom the DOJ accused last week of smuggling Nvidia chips into China on behalf of Megaspeed, resigns from Jiangsu Lettall Electronic — A Chinese businessman accused of smuggling Nvidia Corp. chips into the country has stepped down as chairman …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7017
+      },
+      {
+        "id": "b4e6181d02e65dfe",
+        "title": "The US' MATCH Act threatens to punish allies like the Netherlands and Japan if they don't match new chip export rules; if they do, Beijing will likely retaliate (Matthew Eitel/CEPA)",
+        "url": "https://www.techmeme.com/261215/p13#a261215p13",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1797333302000,
+        "summary": "Matthew Eitel / CEPA: The US' MATCH Act threatens to punish allies like the Netherlands and Japan if they don't match new chip export rules; if they do, Beijing will likely retaliate — Beijing is poised to punish European and Japanese companies if they obey Washington's orders to stop selling and servicing chipmaking machines in China.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7554
+      },
+      {
+        "id": "67f3dab71a053e88",
+        "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
+        "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+        "source": "The Register",
+        "lane": "innovation",
+        "published_ts": 1797333300000,
+        "summary": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone",
+        "tags": [
+          "paas and iaas"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.275
+      },
+      {
+        "id": "5120f0d666003de2",
+        "title": "Atomico, EQT, and other VCs and founders launch Startups for Europe, a Brussels-based lobbying group to cut red tape and push for a single European tech market (Bloomberg)",
+        "url": "https://www.techmeme.com/261215/p12#a261215p12",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1797332479000,
+        "summary": "Bloomberg: Atomico, EQT, and other VCs and founders launch Startups for Europe, a Brussels-based lobbying group to cut red tape and push for a single European tech market — Venture capital firms, including Atomico and EQT have teamed up with entrepreneurs to form a lobbying group to influence startup policy …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7521
+      },
+      {
+        "id": "8b9dfcf7dd3b6d76",
+        "title": "'Star Trek' Captain Alex Kurtzman Leaving CBS Studios After 15 Years",
+        "url": "https://entertainment.slashdot.org/story/26/12/15/0331240/star-trek-captain-alex-kurtzman-leaving-cbs-studios-after-15-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+        "source": "Slashdot",
+        "lane": "innovation",
+        "published_ts": 1797332400000,
+        "summary": "Alex Kurtzman, who has overseen the Star Trek franchise throughout the streaming era, is leaving CBS Studios after 15 years to pursue new creative opportunities. His departure comes as Strange New Worlds and Starfleet Academy prepare to air their final seasons in 2027, potentially leaving Paramount+ without an ongoing Star Trek series for the first time since 2017. From The Hollywood Reporter: Kur",
+        "tags": [
+          "tv"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2689
+      },
+      {
+        "id": "cb43db016a829f3d",
+        "title": "French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022 (Benoit Berthelot/Bloomberg)",
+        "url": "https://www.techmeme.com/261215/p10#a261215p10",
+        "source": "Techmeme",
+        "lane": "innovation",
+        "published_ts": 1797331202000,
+        "summary": "Benoit Berthelot / Bloomberg: French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022 — French regulators have fined Meta Platforms Inc. €275 million ($295 million) for abusing its dominant position in the local advertising market on social media.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.6916
+      },
+      {
+        "id": "8ea318d77ebe6d9c",
+        "title": "Satellite sovereignty gains ground as European buyers weigh local control",
+        "url": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+        "source": "The Register",
+        "lane": "innovation",
+        "published_ts": 1797330540000,
+        "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms procurement",
+        "tags": [
+          "networks"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.3569
+      },
+      {
+        "id": "a5d38b2853fa2f61",
+        "title": "AJ Bell admits intruder accessed customer account information",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+        "source": "The Register",
+        "lane": "innovation",
+        "published_ts": 1797326880000,
+        "summary": "Another British investment platform falls victim to a security breach in less than a week",
+        "tags": [
+          "cyber-crime"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.232
+      },
+      {
+        "id": "aca2a04d076bc74a",
+        "title": "Graphics on a 16×2 LCD",
+        "url": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/",
+        "source": "Hackaday",
+        "lane": "innovation",
+        "published_ts": 1797325250000,
+        "summary": "The 16×2 character LCD, complete with I2C “backpack” that lets you control it with just two pins on your microcontroller of choice, is a staple of modern hobby electronics. The …read more",
+        "tags": [
+          "classic hacks",
+          "parts",
+          "16x2",
+          "16x2 lcd",
+          "character lcd",
+          "custom character"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2562
+      },
+      {
+        "id": "8043ed4880209db4",
+        "title": "Beal's Conjecture Solved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "source": "Hacker News",
+        "lane": "innovation",
+        "published_ts": 1797323832000,
+        "summary": "",
+        "tags": [
+          "hn",
+          "points:85"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2121
+      },
+      {
+        "id": "890396efc9eeaf40",
+        "title": "Illinois appeals court frees gambling-loss suit against VGW, Zula, PrizePicks from arbitration",
+        "url": "https://readwrite.com/illinois-appeals-court-frees-gambling-loss-suit-against-vgw-zula-prizepicks-from-arbitration/",
+        "source": "ReadWrite",
+        "lane": "innovation",
+        "published_ts": 1797319114000,
+        "summary": "Illinois' First District Appellate Court ruled that Illinois Gambling Recovery LLC cannot be forced into arbitration and sent its Loss Recovery Act case against sweepstakes and DFS operators back to Cook County. The published opinion declines to follow Alabama and Massachusetts rulings, giving third-party loss-recovery plaintiffs an Illinois precedent and keeping a treble-damages claim alive in co",
+        "tags": [
+          "news"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.013
+      },
       {
         "id": "4e9e5091648e1ad7",
         "title": "Telly Boy Makes Color TV On Any Microcontroller",
@@ -1014,7 +1261,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.3073
+        "score": 1.1857
       },
       {
         "id": "8ecc118b776c1887",
@@ -1027,7 +1274,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7516
+        "score": 0.6817
       },
       {
         "id": "7d7fcfc895c24d8c",
@@ -1042,7 +1289,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2675
+        "score": 1.1496
       },
       {
         "id": "acf623db4ae367eb",
@@ -1057,7 +1304,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1802
+        "score": 1.0704
       },
       {
         "id": "46cfd53c3b4b1f3d",
@@ -1074,7 +1321,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0155
+        "score": 0.921
       },
       {
         "id": "7ebf68e9d2f2146f",
@@ -1090,7 +1337,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.194
+        "score": 1.0829
       },
       {
         "id": "ce94720ad3fc9556",
@@ -1103,7 +1350,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6361
+        "score": 0.5769
       },
       {
         "id": "817628b2f48a2126",
@@ -1120,7 +1367,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6591
+        "score": 0.5978
       },
       {
         "id": "52380433da54f188",
@@ -1137,7 +1384,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1731
+        "score": 1.064
       },
       {
         "id": "5f33c05516b48737",
@@ -1154,7 +1401,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1646
+        "score": 1.0562
       },
       {
         "id": "8558089328d34925",
@@ -1169,7 +1416,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1246
+        "score": 1.02
       },
       {
         "id": "cdd9b7bf0f1d146b",
@@ -1186,7 +1433,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.66
+        "score": 0.5986
       },
       {
         "id": "c22c94edfd079e52",
@@ -1199,7 +1446,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5995
+        "score": 0.5437
       },
       {
         "id": "6ccde36e001a7c5e",
@@ -1219,7 +1466,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6474
+        "score": 0.5872
       },
       {
         "id": "b16b8105e10ead6a",
@@ -1234,7 +1481,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0893
+        "score": 0.9879
       },
       {
         "id": "9a53d41fad2e7bdc",
@@ -1251,7 +1498,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7099
+        "score": 0.6438
       },
       {
         "id": "67fc4acf57e51a37",
@@ -1267,7 +1514,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0728
+        "score": 0.973
       },
       {
         "id": "58c0f5f9beac577c",
@@ -1286,7 +1533,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0994
+        "score": 0.9971
       },
       {
         "id": "61f0da7bc88ba095",
@@ -1301,7 +1548,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0685
+        "score": 0.9691
       },
       {
         "id": "a397d08334cc90b4",
@@ -1318,7 +1565,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6828
+        "score": 0.6193
       },
       {
         "id": "0c558b8ad5946b1e",
@@ -1334,7 +1581,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1478
+        "score": 1.041
       },
       {
         "id": "c1b0e00beeb258f4",
@@ -1350,7 +1597,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.629
+        "score": 0.5705
       },
       {
         "id": "7bfce19a9dfd00f5",
@@ -1366,7 +1613,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0366
+        "score": 0.9402
       },
       {
         "id": "f4b9d0d67c98eb56",
@@ -1381,7 +1628,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0331
+        "score": 0.937
       },
       {
         "id": "96db12b6afafad88",
@@ -1397,7 +1644,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.033
+        "score": 0.9369
       },
       {
         "id": "d973ba7cef5545d1",
@@ -1415,7 +1662,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6356
+        "score": 0.5765
       },
       {
         "id": "de8efd250b38c775",
@@ -1430,7 +1677,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6435
+        "score": 0.5836
       },
       {
         "id": "6858e4e00e5b70af",
@@ -1447,7 +1694,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6111
+        "score": 0.5542
       },
       {
         "id": "8dd5eb1529b8825a",
@@ -1463,7 +1710,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0235
+        "score": 0.9283
       },
       {
         "id": "bd07b293edece0e6",
@@ -1479,7 +1726,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0179
+        "score": 0.9232
       },
       {
         "id": "069d982f6718075f",
@@ -1498,7 +1745,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5781
+        "score": 0.5243
       },
       {
         "id": "91f4298dc7c3b11e",
@@ -1515,7 +1762,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0426
+        "score": 0.9456
       },
       {
         "id": "751747ebc36c2519",
@@ -1530,7 +1777,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0118
+        "score": 0.9176
       },
       {
         "id": "0efe926e019ff154",
@@ -1546,7 +1793,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7055
+        "score": 0.6398
       },
       {
         "id": "1f8061c2f7a6147b",
@@ -1559,7 +1806,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 1.0366
+        "score": 0.9402
       },
       {
         "id": "26899836c9ddddf9",
@@ -1578,7 +1825,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5728
+        "score": 0.5195
       },
       {
         "id": "e53593aa84dba86d",
@@ -1596,7 +1843,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5965
+        "score": 0.541
       },
       {
         "id": "a6ef83c84f7d8817",
@@ -1611,7 +1858,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0021
+        "score": 0.9089
       },
       {
         "id": "08808e9c714a99c2",
@@ -1626,7 +1873,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9927
+        "score": 0.9003
       },
       {
         "id": "333035d3649e01e4",
@@ -1642,7 +1889,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6394
+        "score": 0.58
       },
       {
         "id": "f22363f5d88f118b",
@@ -1659,7 +1906,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5607
+        "score": 0.5085
       },
       {
         "id": "53d71a2faea01af4",
@@ -1675,7 +1922,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5768
+        "score": 0.5231
       },
       {
         "id": "75c7275877fb5d6f",
@@ -1688,275 +1935,369 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.574
-      },
-      {
-        "id": "6d20e261c316bad0",
-        "title": "Recalculating How We Use WebAssembly",
-        "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-        "source": "Hacker News",
-        "lane": "innovation",
-        "published_ts": 1797262754000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:12"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.964
-      },
-      {
-        "id": "bb470d38fbdea916",
-        "title": "WMIC is gone from Windows 11, and old troubleshooting commands will fail",
-        "url": "https://www.makeuseof.com/windows-11-wmic-commands-replacements/",
-        "source": "MakeUseOf",
-        "lane": "innovation",
-        "published_ts": 1797262216000,
-        "summary": "Your hardware details are still there, just behind different commands.",
-        "tags": [
-          "windows",
-          "powershell",
-          "windows tips"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5712
-      },
-      {
-        "id": "9c8a2efd35f9f7bb",
-        "title": "Algorithmic Wage Experiments Destabilize Nursing",
-        "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-        "source": "Hacker News",
-        "lane": "innovation",
-        "published_ts": 1797261721000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:53"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9587
-      },
-      {
-        "id": "51b9e4e59dbd2e3c",
-        "title": "Users report December Windows 11 update falling at the final hurdle",
-        "url": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
-        "source": "The Register",
-        "lane": "innovation",
-        "published_ts": 1797261300000,
-        "summary": "Some PCs reach 99% before failing, with October's preview release under suspicion",
-        "tags": [
-          "os platforms"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9565
-      },
-      {
-        "id": "4f2769f366e99d40",
-        "title": "SCOTUS declines to hear Apple's appeal challenging the ITC's December 2023 import ban on Apple Watches in its long-running dispute with Danaher-owned Masimo (Blake Brittain/Reuters)",
-        "url": "https://www.techmeme.com/261214/p26#a261214p26",
-        "source": "Techmeme",
-        "lane": "innovation",
-        "published_ts": 1797260779000,
-        "summary": "Blake Brittain / Reuters: SCOTUS declines to hear Apple's appeal challenging the ITC's December 2023 import ban on Apple Watches in its long-running dispute with Danaher-owned Masimo — The US Supreme Court declined on Monday to hear Apple's (AAPL.O) challenge to a US trade tribunal's decision that led to an import ban …",
-        "tags": [],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5233
-      },
-      {
-        "id": "b049087e7643ddb7",
-        "title": "You Can Now Play Grand Theft Auto III on the Nokia N-Gage",
-        "url": "https://hackaday.com/2026/12/14/you-can-now-play-grand-theft-auto-iii-on-the-nokia-n-gage/",
-        "source": "Hackaday",
-        "lane": "innovation",
-        "published_ts": 1797260452000,
-        "summary": "It seems fair to call Nokia’s 2003-era N-Gage cellphone a bit of a flop, as this hybrid cellphone-gaming system didn’t make much of a splash. Over its two-year lifespan it …read more",
-        "tags": [
-          "games",
-          "phone hacks",
-          "grand theft auto",
-          "gta",
-          "n-gage",
-          "nokia"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9794
-      },
-      {
-        "id": "3a27e8eb7fa4a20f",
-        "title": "I gave my Raspberry Pi one job that my backup software couldn't do",
-        "url": "https://www.makeuseof.com/gave-raspberry-pi-job-backup-software-couldnt-do/",
-        "source": "MakeUseOf",
-        "lane": "innovation",
-        "published_ts": 1797260416000,
-        "summary": "A backup that's never been restored is just a rumor.",
-        "tags": [
-          "productivity",
-          "raspberry pi",
-          "data backup"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.611
-      },
-      {
-        "id": "3c84144f2b955bf6",
-        "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
-        "source": "The Register",
-        "lane": "innovation",
-        "published_ts": 1797258660000,
-        "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
-        "tags": [
-          "cyber-crime"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9431
-      },
-      {
-        "id": "5f6bd0c950c3485d",
-        "title": "UK PM Andy Burnham says the government is \"almost certain\" Russia's FSB was behind a cyberattack on UK energy infrastructure over the summer, calling it a first (Lucy Fisher/Financial Times)",
-        "url": "https://www.techmeme.com/261214/p25#a261214p25",
-        "source": "Techmeme",
-        "lane": "innovation",
-        "published_ts": 1797258600000,
-        "summary": "Lucy Fisher / Financial Times: UK PM Andy Burnham says the government is “almost certain” Russia's FSB was behind a cyberattack on UK energy infrastructure over the summer, calling it a first — Cyber operation linked to Russia's FSB security service marks a rise in Moscow's hybrid warfare campaign against Britain",
-        "tags": [],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5172
-      },
-      {
-        "id": "7cf4d69ff2a2d62d",
-        "title": "Database management startup ClickHouse raised a $500M Series E at a $25.5B valuation and says it expects to pass $500M in annualized revenue by the end of 2026 (Rebecca Torrence/Bloomberg)",
-        "url": "https://www.techmeme.com/261214/p24#a261214p24",
-        "source": "Techmeme",
-        "lane": "innovation",
-        "published_ts": 1797258004000,
-        "summary": "Rebecca Torrence / Bloomberg: Database management startup ClickHouse raised a $500M Series E at a $25.5B valuation and says it expects to pass $500M in annualized revenue by the end of 2026 — ClickHouse Inc. has raised $500 million in its latest funding round, vaulting the database management startup's valuation …",
-        "tags": [],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5156
-      },
-      {
-        "id": "2202b1ab6a2a2c78",
-        "title": "Apple Reportedly Plans Four AI Product Launches in Just a Few Months",
-        "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/",
-        "source": "Mac Rumors",
-        "lane": "innovation",
-        "published_ts": 1797257085000,
-        "summary": "Apple is aiming to introduce four new AI devices within a few months of each other in 2027, according to Bloomberg's Mark Gurman. In the latest edition of his \"Power On\" newsletter, Gurman said he expects Apple to unveil its first smart glasses at its Worldwide Developers Conference in June. Apple is also apparently considering previewing its tabletop robot at the event. Gurman said Apple plans to",
-        "tags": [
-          "apple intelligence",
-          "bloomberg",
-          "mark gurman"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9619
-      },
-      {
-        "id": "5d2860b2a5e2d32d",
-        "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
-        "url": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
-        "source": "The Register",
-        "lane": "innovation",
-        "published_ts": 1797255240000,
-        "summary": "CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker competition",
-        "tags": [
-          "networks"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.926
-      },
-      {
-        "id": "ad81eb640392ca5f",
-        "title": "This free app is everything Microsoft Paint should have become",
-        "url": "https://www.makeuseof.com/free-app-everything-microsoft-paint-should/",
-        "source": "MakeUseOf",
-        "lane": "innovation",
-        "published_ts": 1797255016000,
-        "summary": "Paint has hinted at being a real editor for 40 years. This app just did it.",
-        "tags": [
-          "creative",
-          "windows app",
-          "open source"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5497
-      },
-      {
-        "id": "a43ad6484ae9328c",
-        "title": "HashiCorp HCP Terraform is still down after the weekend",
-        "url": "https://status.hashicorp.com",
-        "source": "Hacker News",
-        "lane": "innovation",
-        "published_ts": 1797253139000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:191"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9157
-      },
-      {
-        "id": "a68567a61ae7fc28",
-        "title": "Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time (Scott Roxborough/The Hollywood Reporter)",
-        "url": "https://www.techmeme.com/261214/p21#a261214p21",
-        "source": "Techmeme",
-        "lane": "innovation",
-        "published_ts": 1797252901000,
-        "summary": "Scott Roxborough / The Hollywood Reporter: Ampere Analysis expects global streaming subscription revenue to hit a record $175B in 2026, or $198B with ad revenue, passing pay-TV's $164B for the first time — Cheap, ad-supported plans have helped revive growth at global streaming services, a report by Ampere Analysis finds.",
-        "tags": [],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5017
-      },
-      {
-        "id": "9213ddaea92df315",
-        "title": "LG shows off its 'robot face' for humanoids ahead of CES 2027",
-        "url": "https://www.techradar.com/science/robotics/lg-shows-off-its-robot-face-ahead-of-ces-2027-the-real-face-display-tracks-eyes-and-promises-to-make-humanoids-more-life-like",
-        "source": "TechRadar",
-        "lane": "innovation",
-        "published_ts": 1797252721000,
-        "summary": "The Real-Face Display has been developed to make robot interactions more natural, and to improve communications.",
-        "tags": [
-          "robotics",
-          "science"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.7988
-      },
-      {
-        "id": "8e35fc812dbe5a0d",
-        "title": "Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32",
-        "url": "https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth",
-        "source": "Tom's Hardware",
-        "lane": "innovation",
-        "published_ts": 1797252600000,
-        "summary": "This open-source 3D scanner is made of LEGO and affordable electronics to capture 3D objects using photogrammetry.",
-        "tags": [
-          "3d scanning",
-          "3d printing"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.8261
+        "score": 0.5206
       }
     ],
     "ai": [
+      {
+        "id": "ef493afadefddd1a",
+        "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "source": "TechCrunch",
+        "lane": "ai",
+        "published_ts": 1797338518000,
+        "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+        "tags": [
+          "ai",
+          "apps",
+          "ai agents",
+          "antitrust ai",
+          "instinct",
+          "meta"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.807
+      },
+      {
+        "id": "73e8eb2ef980dd31",
+        "title": "Anthropic details its internal agents: ~43K in October, compared to ~5,300 staff, with 72% collaborating in teams of 10+; many are focused on open-ended tasks (Anthropic)",
+        "url": "https://www.techmeme.com/261215/p20#a261215p20",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1797338401000,
+        "summary": "Anthropic: Anthropic details its internal agents: ~43K in October, compared to ~5,300 staff, with 72% collaborating in teams of 10+; many are focused on open-ended tasks — For most of history, scientists mapped the unknown only as fast as they could explore it themselves.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7188
+      },
+      {
+        "id": "d70e56d841964c3b",
+        "title": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)",
+        "url": "https://www.techmeme.com/261215/p19#a261215p19",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1797337500000,
+        "summary": "Axios: OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety — OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump administration …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7726
+      },
+      {
+        "id": "6bfaead7c1922a17",
+        "title": "Claude now lets you create widgets on iOS and Android",
+        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "source": "TechCrunch",
+        "lane": "ai",
+        "published_ts": 1797337460000,
+        "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+        "tags": [
+          "ai",
+          "apps",
+          "claude",
+          "widgets"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.743
+      },
+      {
+        "id": "3e82bf76cb885d50",
+        "title": "Apple Begins Shipping Mac Minis Assembled in Texas",
+        "url": "https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/",
+        "source": "Mac Rumors",
+        "lane": "ai",
+        "published_ts": 1797337069000,
+        "summary": "Apple today announced that the first Mac mini units assembled in Houston, Texas, are now shipping and will reach U.S. customers next week. Apple announced in February that its manufacturing partner Foxconn would assemble some ‌Mac mini‌ units in Houston. The Texas facility handles final assembly using parts from suppliers around the world. Apple's operations chief Sabih Khan said earlier this year",
+        "tags": [
+          "mac mini",
+          "foxconn",
+          "united states"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2391
+      },
+      {
+        "id": "9f868653880b5502",
+        "title": "Former PM Tony Blair says the UK needs to build more AI data centers as 'a new national mission'",
+        "url": "https://www.techradar.com/pro/former-pm-tony-blair-says-the-uk-needs-to-build-more-ai-data-centers-as-a-new-national-mission",
+        "source": "TechRadar",
+        "lane": "ai",
+        "published_ts": 1797336300000,
+        "summary": "UK targets 6GW of AI compute capacity by 2030, but current modelling puts us at 5.1-6.1GW now.",
+        "tags": [
+          "pro"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1328
+      },
+      {
+        "id": "5468b37a62941e63",
+        "title": "Gemini paints my photos for my Samsung Frame, so I skipped the Art Store subscription",
+        "url": "https://www.androidpolice.com/gemini-painted-my-frame-art/",
+        "source": "Android Police",
+        "lane": "ai",
+        "published_ts": 1797336010000,
+        "summary": "I used Gemini to turn my camera roll into art",
+        "tags": [
+          "samsung smartthings",
+          "photo frames",
+          "smart tv",
+          "photo frames"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2321
+      },
+      {
+        "id": "63fb2268c2a4f2cb",
+        "title": "In 2026, AI entertainment was still too sloppy for its own good",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+        "source": "The Verge",
+        "lane": "ai",
+        "published_ts": 1797336000000,
+        "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
+        "tags": [
+          "ai",
+          "entertainment",
+          "film",
+          "tv shows"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.843
+      },
+      {
+        "id": "f00270cf9417a1dc",
+        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+        "source": "TechCrunch",
+        "lane": "ai",
+        "published_ts": 1797336000000,
+        "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+        "tags": [
+          "climate",
+          "ai",
+          "data centers",
+          "energy efficiency",
+          "exclusive"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7962
+      },
+      {
+        "id": "9081cff9a28c08e3",
+        "title": "The deadline for the EU AI Act has been extended. That’s no excuse to pause compliance",
+        "url": "https://www.techradar.com/pro/the-deadline-for-the-eu-ai-act-has-been-extended-thats-no-excuse-to-pause-compliance",
+        "source": "TechRadar",
+        "lane": "ai",
+        "published_ts": 1797335935000,
+        "summary": "Why businesses should use the EU AI Act delay to strengthen governance and unlock AI’s full potential.",
+        "tags": [
+          "pro"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1306
+      },
+      {
+        "id": "9b9b8606fe1b78d3",
+        "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
+        "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+        "source": "Tom's Hardware",
+        "lane": "ai",
+        "published_ts": 1797335726000,
+        "summary": "Shipments of L20, RTX Pro 5000, and the RTX Pro 6000D to China were quietly halted with no announcement from the company, while it also told clients that it was canceling its planned RTX Pro 5500 servers.",
+        "tags": [
+          "policy",
+          "tech industry"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2622
+      },
+      {
+        "id": "7c472f532d3bb195",
+        "title": "OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount (Kai Chen/OpenAI)",
+        "url": "https://www.techmeme.com/261215/p15#a261215p15",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1797334801000,
+        "summary": "Kai Chen / OpenAI: OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount — - Human comprehension is not fixed. … - A comprehensible future can still be transformative. … - Training under weaker supervision.",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.7615
+      },
+      {
+        "id": "c581a1f5d3cd3d19",
+        "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+        "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+        "source": "The Verge",
+        "lane": "ai",
+        "published_ts": 1797334259000,
+        "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
+        "tags": [
+          "ai",
+          "cameras",
+          "gadgets",
+          "news",
+          "tech"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.8352
+      },
+      {
+        "id": "1520b09a7db66b5e",
+        "title": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+        "source": "Tom's Hardware",
+        "lane": "ai",
+        "published_ts": 1797332700000,
+        "summary": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs and adds computer use at the same price.",
+        "tags": [
+          "artificial intelligence",
+          "tech industry"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2419
+      },
+      {
+        "id": "22f66cc9e6b68b0b",
+        "title": "Apple delays two of the Apple Watch’s most intriguing AI features",
+        "url": "https://www.techradar.com/ai-platforms-assistants/apple-intelligence/apple-delays-two-of-the-apple-watchs-most-intriguing-ai-features-siri-recap-and-live-rewind-will-stay-in-beta-for-now",
+        "source": "TechRadar",
+        "lane": "ai",
+        "published_ts": 1797332620000,
+        "summary": "Apple is delaying the public release of Siri Recap and Live Rewind, and after testing both on my Apple Watch Ultra 4, I've seen plenty of potential alongside some quirks.",
+        "tags": [
+          "apple intelligence",
+          "smartwatches",
+          "ai platforms & assistants",
+          "health & fitness"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.8886
+      },
+      {
+        "id": "5196e37d9b74804b",
+        "title": "Building the factory floor for AI agents",
+        "url": "https://www.techradar.com/pro/building-the-factory-floor-for-ai-agents",
+        "source": "TechRadar",
+        "lane": "ai",
+        "published_ts": 1797332544000,
+        "summary": "An AI agent’s mistake can spread across systems. How should businesses limit its reach?",
+        "tags": [
+          "pro"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.8882
+      },
+      {
+        "id": "02541e20cdd82f1b",
+        "title": "Scammers bypassed X’s ad checks again with Laura Kuenssberg AI deepfakes and a fake Guardian article — and an independent bookstore was bizarrely caught in the crossfire",
+        "url": "https://www.techradar.com/computing/computing-security/scammers-bypassed-xs-ad-checks-again-with-laura-kuenssberg-ai-deepfake",
+        "source": "TechRadar",
+        "lane": "ai",
+        "published_ts": 1797332191000,
+        "summary": "The AI slop whack-a-mole continues",
+        "tags": [
+          "computing security",
+          "computing"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.8865
+      },
+      {
+        "id": "db54a400099fef86",
+        "title": "Oracle says it completed a data center for OpenAI in Abilene, Texas, ahead of schedule; other OpenAI projects in New Mexico and Wisconsin are severely delayed (Rafe Rosner-Uddin/Financial Times)",
+        "url": "https://www.techmeme.com/261215/p11#a261215p11",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1797331800000,
+        "summary": "Rafe Rosner-Uddin / Financial Times: Oracle says it completed a data center for OpenAI in Abilene, Texas, ahead of schedule; other OpenAI projects in New Mexico and Wisconsin are severely delayed — Database group reports better than expected revenue in the latest quarter — Oracle shares rose after the tech giant posted stronger …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.6939
+      },
+      {
+        "id": "049fc8d943fb5c31",
+        "title": "Almost all businesses say they've had a printer hacked during the past two years",
+        "url": "https://www.techradar.com/pro/security/almost-all-businesses-say-theyve-had-a-printer-hacked-during-the-past-two-years",
+        "source": "TechRadar",
+        "lane": "ai",
+        "published_ts": 1797330446000,
+        "summary": "AI means the economics of attacking printers and other network devices has become more attractive, and the risks could be considerable.",
+        "tags": [
+          "security",
+          "cyber security",
+          "cyber crime",
+          "pro",
+          "computing",
+          "computing security"
+        ],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.8783
+      },
+      {
+        "id": "22054c700a15b4c7",
+        "title": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe",
+        "url": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
+        "source": "Phys.org",
+        "lane": "ai",
+        "published_ts": 1797328803000,
+        "summary": "A team of researchers worked with a multi-agent AI system to top the leaderboard at a cosmology competition, beating a field of human experts and demonstrating both the promise and the caveats of working with AI to solve scientific problems.",
+        "tags": [
+          "galaxies & cosmology"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.3059
+      },
+      {
+        "id": "11b5e60f316690f2",
+        "title": "A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack)",
+        "url": "https://www.techmeme.com/261215/p9#a261215p9",
+        "source": "Techmeme",
+        "lane": "ai",
+        "published_ts": 1797325503000,
+        "summary": "Jessica Wachtel / The New Stack: A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost — Meta's Muse Ember 1.1 isn't smarter than Claude Haiku 5.5, but it's more patient. Since Meta doesn't charge extra for long requests …",
+        "tags": [],
+        "paywall": false,
+        "impact": "normal",
+        "score": 0.6709
+      },
+      {
+        "id": "9409f6609cb4891a",
+        "title": "AI taught robots to think. Now they need to learn to move.",
+        "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+        "source": "MIT Technology Review",
+        "lane": "ai",
+        "published_ts": 1797323063000,
+        "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+        "tags": [
+          "artificial intelligence",
+          "app",
+          "artificial intelligence",
+          "opinion",
+          "subscriber-only stories"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.3037
+      },
       {
         "id": "54ce558fa1b78a8f",
         "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg)",
@@ -1968,7 +2309,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7175
+        "score": 0.6507
       },
       {
         "id": "41d7ad36d178fd50",
@@ -1981,7 +2322,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7049
+        "score": 0.6394
       },
       {
         "id": "106e7e24957e579d",
@@ -1994,7 +2335,103 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7387
+        "score": 0.6699
+      },
+      {
+        "id": "3463e2b6ec9f09e7",
+        "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+        "url": "https://arxiv.org/abs/2612.19067",
+        "source": "arXiv cs.AI",
+        "lane": "ai",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans ",
+        "tags": [
+          "cs.ai",
+          "cs.lg",
+          "cs.ma"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2209
+      },
+      {
+        "id": "12e19b6a3f8cd3f5",
+        "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+        "url": "https://arxiv.org/abs/2612.19200",
+        "source": "arXiv cs.AI",
+        "lane": "ai",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at w",
+        "tags": [
+          "cs.ai",
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2209
+      },
+      {
+        "id": "3a620312e1d6b649",
+        "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+        "url": "https://arxiv.org/abs/2612.19399",
+        "source": "arXiv cs.AI",
+        "lane": "ai",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19399v1 Announce Type: new Abstract: Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI expert proxies, clinician-authored agents that reflect an individual clinician's practice philosophies, communication styles, and professional values. Through a survey (N=48) and intervi",
+        "tags": [
+          "cs.ai",
+          "cs.hc"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2209
+      },
+      {
+        "id": "4e02060642527205",
+        "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+        "url": "https://arxiv.org/abs/2612.19445",
+        "source": "arXiv cs.AI",
+        "lane": "ai",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19445v1 Announce Type: new Abstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yield, or why the rest resist. We address this gap with a prospective audit in which two publicly avail",
+        "tags": [
+          "cs.ai"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2209
+      },
+      {
+        "id": "f2bb646f4bd09e2d",
+        "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+        "url": "https://arxiv.org/abs/2612.19555",
+        "source": "arXiv cs.AI",
+        "lane": "ai",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19555v1 Announce Type: new Abstract: Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are pr",
+        "tags": [
+          "cs.ai",
+          "cs.ma"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2209
+      },
+      {
+        "id": "8d1857152db6adef",
+        "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+        "url": "https://arxiv.org/abs/2612.19557",
+        "source": "arXiv cs.AI",
+        "lane": "ai",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19557v1 Announce Type: new Abstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers c",
+        "tags": [
+          "cs.ai",
+          "cond-mat.mtrl-sci"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2209
       },
       {
         "id": "739300a481944aba",
@@ -2010,7 +2447,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1696
+        "score": 1.0608
       },
       {
         "id": "f2ca49172d9e058d",
@@ -2025,7 +2462,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2168
+        "score": 1.1036
       },
       {
         "id": "186ea43b60d9bfcd",
@@ -2040,7 +2477,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6913
+        "score": 0.627
       },
       {
         "id": "e57fb7e46669990c",
@@ -2056,7 +2493,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.256
+        "score": 1.1392
       },
       {
         "id": "eddbd7e70af7fadf",
@@ -2069,7 +2506,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 1.2879
+        "score": 1.168
       },
       {
         "id": "d7d1035a30af897d",
@@ -2082,7 +2519,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 1.2842
+        "score": 1.1647
       },
       {
         "id": "5e7b20d94987caa5",
@@ -2097,7 +2534,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2464
+        "score": 1.1304
       },
       {
         "id": "17683bc207338c57",
@@ -2115,7 +2552,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7073
+        "score": 0.6415
       },
       {
         "id": "f50ef8e4ca4381f9",
@@ -2132,7 +2569,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0931
+        "score": 0.9914
       },
       {
         "id": "d2230a9a605219eb",
@@ -2148,7 +2585,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1473
+        "score": 1.0406
       },
       {
         "id": "a91d378b2ea574e3",
@@ -2164,7 +2601,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0886
+        "score": 0.9873
       },
       {
         "id": "261a62cb3dabc024",
@@ -2179,7 +2616,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7697
+        "score": 0.6981
       },
       {
         "id": "1d89d14dedf67b0d",
@@ -2194,7 +2631,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9945
+        "score": 0.902
       },
       {
         "id": "610d34a0b8c315ef",
@@ -2210,7 +2647,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.134
+        "score": 1.0285
       },
       {
         "id": "cde9fea3a2a164b4",
@@ -2225,7 +2662,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2236
+        "score": 1.1097
       },
       {
         "id": "55608d3eb8800ce1",
@@ -2240,7 +2677,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2226
+        "score": 1.1089
       },
       {
         "id": "818bf04d96f09539",
@@ -2255,7 +2692,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.7596
+        "score": 0.6889
       },
       {
         "id": "7bc5385fd3495f5e",
@@ -2272,7 +2709,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0636
+        "score": 0.9647
       },
       {
         "id": "1eead290ac1a7b7f",
@@ -2289,7 +2726,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6864
+        "score": 0.6226
       },
       {
         "id": "97a592ad22fa0792",
@@ -2302,7 +2739,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6582
+        "score": 0.5969
       },
       {
         "id": "62a4dc3aef5046ae",
@@ -2315,7 +2752,7 @@
         "tags": [],
         "paywall": false,
         "impact": "normal",
-        "score": 0.6582
+        "score": 0.5969
       },
       {
         "id": "ed3141f9ba76bfd7",
@@ -2330,7 +2767,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1993
+        "score": 1.0877
       },
       {
         "id": "6add19cd8301e0d8",
@@ -2345,7 +2782,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.065
+        "score": 0.9659
       },
       {
         "id": "973de683eed7d87f",
@@ -2360,7 +2797,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1772
+        "score": 1.0677
       },
       {
         "id": "7a63e3e29cb5b34e",
@@ -2380,7 +2817,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0301
+        "score": 0.9343
       },
       {
         "id": "4b550bdf796f98d8",
@@ -2393,7 +2830,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 1.1957
+        "score": 1.0845
       },
       {
         "id": "4d6e1a1e99213279",
@@ -2408,7 +2845,7 @@
         ],
         "paywall": false,
         "impact": "normal",
-        "score": 0.5772
+        "score": 0.5235
       },
       {
         "id": "8dcc9a64ce56b8c9",
@@ -2428,7 +2865,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0236
+        "score": 0.9284
       },
       {
         "id": "88953c54cbcf705c",
@@ -2444,477 +2881,78 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0178
-      },
-      {
-        "id": "76c2084f58686c34",
-        "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
-        "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-        "source": "Engadget",
-        "lane": "ai",
-        "published_ts": 1797281753000,
-        "summary": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
-        "tags": [
-          "meta"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6182
-      },
-      {
-        "id": "32d6559948ef513f",
-        "title": "OpenAI’s Skydive is so much more than voice control for your Mac — and its demo nearly brought me to tears",
-        "url": "https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears",
-        "source": "TechRadar",
-        "lane": "ai",
-        "published_ts": 1797281244000,
-        "summary": "OpenAI unveils Skydive, a natural-language, voice-controlled AI for your Mac, with some major accessibility implications.",
-        "tags": [
-          "ai platforms & assistants"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.7443
-      },
-      {
-        "id": "35794404894d800b",
-        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-        "source": "TechCrunch",
-        "lane": "ai",
-        "published_ts": 1797280912000,
-        "summary": "Perplexity's pivot to enterprise AI is working.",
-        "tags": [
-          "ai",
-          "aravind srinivas",
-          "in brief",
-          "perplexity"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6538
-      },
-      {
-        "id": "67ffc445ff6b5015",
-        "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-        "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-        "source": "The Register",
-        "lane": "ai",
-        "published_ts": 1797280587000,
-        "summary": "The play's the thing, wherein we'll catch the model thinking",
-        "tags": [
-          "research"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.1453
-      },
-      {
-        "id": "a6d1263d4198214a",
-        "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-        "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-        "source": "Ars Technica AI",
-        "lane": "ai",
-        "published_ts": 1797277327000,
-        "summary": "It even tests modded EVs to ensure their range isn't too diminished.",
-        "tags": [
-          "cars",
-          "carb",
-          "emissions",
-          "epa",
-          "sema"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9925
-      },
-      {
-        "id": "14a1839be4ea3c38",
-        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-        "source": "TechCrunch",
-        "lane": "ai",
-        "published_ts": 1797277091000,
-        "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-        "tags": [
-          "ai",
-          "openai"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5932
-      },
-      {
-        "id": "2afca8a603ecbe8e",
-        "title": "Apple Shares 10 Things to Try With Siri AI in iOS 27.3",
-        "url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
-        "source": "Mac Rumors",
-        "lane": "ai",
-        "published_ts": 1797276562000,
-        "summary": "Today's iOS 27.3, iPadOS 27.3, and macOS 27.3 updates add new Siri AI app features, allowing ‌Siri‌ to do more in and across apps. ‌Siri‌ can manage large numbers of files or photos, access health data, organize emails, and much more. To show off the new capabilities, Apple shared a list of 10 things users should try with ‌Siri‌ AI. Apple says ‌Siri‌ can do things like sort emails into folders in ",
-        "tags": [
-          "ios 27",
-          "siri"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0675
-      },
-      {
-        "id": "9d9e21eb9dff64a6",
-        "title": "'Agents work at machine speed, so safeguards must be in place before anything goes wrong': HP tells us why agentic AI is the most urgent security gap facing businesses today",
-        "url": "https://www.techradar.com/pro/security/agents-work-at-machine-speed-so-safeguards-must-be-in-place-before-anything-goes-wrong-hp-tells-us-why-agentic-ai-is-the-most-urgent-security-gap-facing-businesses-today",
-        "source": "TechRadar",
-        "lane": "ai",
-        "published_ts": 1797276300000,
-        "summary": "How can your business spot, and stay protected from, AI agents?",
-        "tags": [
-          "security",
-          "ai platforms & assistants",
-          "pro"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.7249
-      },
-      {
-        "id": "e2e56c8cb50091f7",
-        "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
-        "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-        "source": "Engadget",
-        "lane": "ai",
-        "published_ts": 1797274811000,
-        "summary": "With AI-powered insights, Apple's aiming to help you make more sense of your health data.",
-        "tags": [
-          "apple"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5956
-      },
-      {
-        "id": "23229e64f2e2b081",
-        "title": "CEO John Ternus Insists Apple Isn't Passive On AI",
-        "url": "https://apple.slashdot.org/story/26/12/14/1715252/ceo-john-ternus-insists-apple-isnt-passive-on-ai?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-        "source": "Slashdot",
-        "lane": "ai",
-        "published_ts": 1797274800000,
-        "summary": "Apple CEO John Ternus has pushed back against suggestions that the company is taking a passive approach to AI, saying he uses Siri AI \"many times a day\" to find photos and messages and even relied on it to figure out how to operate a hotel coffee machine. \"It told me exactly how to do it,\" Ternus told the OMR Podcast's Philipp Westermeyer. \"I don't think we're taking on a passive role,\" Ternus sai",
-        "tags": [
-          "ai"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.1104
-      },
-      {
-        "id": "56e082fd392ed411",
-        "title": "OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice",
-        "url": "https://www.cnet.com/tech/services-and-software/openai-chatgpt-skydive-mac-tool-voice-control/",
-        "source": "CNET",
-        "lane": "ai",
-        "published_ts": 1797274800000,
-        "summary": "The assistive-focused tool is very different from agentic Dots, and can click, scroll and operate your OS at a distance.",
-        "tags": [
-          "ai"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6423
-      },
-      {
-        "id": "0aab4f9e1528c530",
-        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-        "source": "The Verge",
-        "lane": "ai",
-        "published_ts": 1797274800000,
-        "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-        "tags": [
-          "ai",
-          "apps",
-          "news",
-          "openai",
-          "tech"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6204
-      },
-      {
-        "id": "4a5514a71546a3a2",
-        "title": "ChatGPT can now use your computer while you tell it what to do",
-        "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
-        "source": "Engadget",
-        "lane": "ai",
-        "published_ts": 1797274800000,
-        "summary": "Skydive allows the chatbot to respond nearly instantaneously to commands.",
-        "tags": [
-          "ai"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5515
-      },
-      {
-        "id": "4595a4cb97eb3c71",
-        "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-        "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-        "source": "Engadget",
-        "lane": "ai",
-        "published_ts": 1797274367000,
-        "summary": "Gemini Agent is a \"personal, proactive and powerful way to get things done in one continuous conversation.\"",
-        "tags": [
-          "ai",
-          "google"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.5502
-      },
-      {
-        "id": "095a69542b5d3521",
-        "title": "Apple’s iOS 27.3 update expands Siri AI",
-        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-        "source": "The Verge",
-        "lane": "ai",
-        "published_ts": 1797273139000,
-        "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-        "tags": [
-          "ai",
-          "apple",
-          "ios",
-          "news",
-          "tech"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6641
-      },
-      {
-        "id": "02b7a88056bbb544",
-        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-        "url": "https://twitter.com/paulg/status/2132515722815316160",
-        "source": "Hacker News",
-        "lane": "ai",
-        "published_ts": 1797272733000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:156"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0982
-      },
-      {
-        "id": "7e8ba12595e62906",
-        "title": "Bipartisan SAFE and TRACE bills target AI with strict developer liability",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
-        "source": "Tom's Hardware",
-        "lane": "ai",
-        "published_ts": 1797272589000,
-        "summary": "The pair of U.S. bipartisan bills, SAFE AI and TRACE Acts, both seek to begin tighter regulation over AI models in the nation, with controversial proposals in tow.",
-        "tags": [
-          "artificial intelligence",
-          "tech industry"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9928
-      },
-      {
-        "id": "2fc316738a2d54af",
-        "title": "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More",
-        "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
-        "source": "Mac Rumors",
-        "lane": "ai",
-        "published_ts": 1797272446000,
-        "summary": "Apple today released macOS Golden Gate 27.3, an update for the macOS 27.3 operating system that came out in September. macOS 27.3 comes a little over a month after Apple released macOS 27.2. ‌macOS Golden Gate‌ 27.3 adds Vertical Tabs and an Adaptive Dark Mode to Safari. Vertical Tabs offer more display space by moving tabs to the left, while Adaptive ‌Dark Mode‌ automatically darkens light-colore",
-        "tags": [
-          "featured",
-          "macos golden gate"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0443
-      },
-      {
-        "id": "daca8e709de507be",
-        "title": "iOS 27.3 is Out With a New Health App and Siri AI Usage Limits",
-        "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/",
-        "source": "Mac Rumors",
-        "lane": "ai",
-        "published_ts": 1797272009000,
-        "summary": "Apple today released iOS 27.3, the biggest update to iOS 27 so far. iOS 27.3 is accompanied by iPadOS 27.3. Subscribe to the MacRumors YouTube channel for more videos. iOS 27.3 adds an overhauled version of the Health app powered by Apple Intelligence. It includes a more useful look at your current data in the Insights tab, while the Longevity tab features a longer-term health view complete with a",
-        "tags": [
-          "featured",
-          "ios 27",
-          "siri"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0418
-      },
-      {
-        "id": "f602a1f550d6f07c",
-        "title": "Apple Releases HomePod Software 27.3 With Siri AI for HomePod Mini 2",
-        "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/",
-        "source": "Mac Rumors",
-        "lane": "ai",
-        "published_ts": 1797271920000,
-        "summary": "Alongside iOS 27.3, iPadOS 27.3, and macOS 27.3, Apple today released HomePod Software 27.3 for the ‌HomePod‌ and ‌HomePod‌ mini. ‌HomePod‌ Software 27.3 adds Siri AI to the HomePod mini 2. When the speaker is set up with a compatible iPhone or iPad, ‌Siri‌ AI on ‌HomePod mini 2‌ can use broad world knowledge and personal context to help users \"get more done every day.\" ‌Siri‌ AI on the ‌HomePod m",
-        "tags": [
-          "homepod",
-          "homepod mini",
-          "siri",
-          "outlets:2"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0414
-      },
-      {
-        "id": "a371da12a37d3c01",
-        "title": "The AI clone economy",
-        "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-        "source": "MIT Technology Review",
-        "lane": "ai",
-        "published_ts": 1797271669000,
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-        "tags": [
-          "artificial intelligence",
-          "app",
-          "artificial intelligence",
-          "the algorithm"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.092
-      },
-      {
-        "id": "e0a893278fe486d9",
-        "title": "'I believe that the economy is undergoing a structural change': Using AI instead of hiring human graduates could be costing the US billions every year",
-        "url": "https://www.techradar.com/pro/i-believe-that-the-economy-is-undergoing-a-structural-change-using-ai-instead-of-hiring-human-graduates-could-be-costing-the-us-billions-every-year",
-        "source": "TechRadar",
-        "lane": "ai",
-        "published_ts": 1797271500000,
-        "summary": "Using AI instead of hiring graduates is \"alarming\" for the US economy, and there are plenty of impacts associated with it, report warns.",
-        "tags": [
-          "pro",
-          "ai platforms & assistants"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.7065
-      },
-      {
-        "id": "38e580bd97b57da6",
-        "title": "I yelled the Wi-Fi password at every holiday guest until Claude built them a website",
-        "url": "https://www.androidpolice.com/i-built-a-guest-guide-with-claude/",
-        "source": "Android Police",
-        "lane": "ai",
-        "published_ts": 1797271210000,
-        "summary": "6 ways Claude helped me stop repeating myself to holiday guests",
-        "tags": [
-          "anthropic claude",
-          "wi-fi",
-          "best reads",
-          "productivity",
-          "android police's best reads"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.7684
-      },
-      {
-        "id": "4e5592b126922fb0",
-        "title": "Inside Meta's Secretive Book-Scanning Initiative, 'Project Vellum'",
-        "url": "https://news.slashdot.org/story/26/12/14/1653214/inside-metas-secretive-book-scanning-initiative-project-vellum?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-        "source": "Slashdot",
-        "lane": "ai",
-        "published_ts": 1797271200000,
-        "summary": "Newly unsealed court documents reveal that Meta developed a secretive initiative called \"Project Vellum\" to purchase, destructively scan and digitize up to 20 million physical books for AI training. \"At one point, internal records show, Meta contemplated spending as much as $80 million on 1 million books in roughly two weeks,\" reports Politico. The project is now at the center of multiple copyrigh",
-        "tags": [
-          "books"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 1.0892
-      },
-      {
-        "id": "87aa9fe8b2c9bbf3",
-        "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-        "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-        "source": "Ars Technica AI",
-        "lane": "ai",
-        "published_ts": 1797270956000,
-        "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
-        "tags": [
-          "gaming",
-          "enforcement",
-          "microsoft",
-          "suspension",
-          "xbox",
-          "xbox live"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.7674
-      },
-      {
-        "id": "24ded5869f1244b1",
-        "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-        "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-        "source": "The Verge",
-        "lane": "ai",
-        "published_ts": 1797269821000,
-        "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
-        "tags": [
-          "ai",
-          "apple",
-          "news",
-          "tech"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.6524
-      },
-      {
-        "id": "b1ddadedb350d6bd",
-        "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-        "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-        "source": "Ars Technica AI",
-        "lane": "ai",
-        "published_ts": 1797268858000,
-        "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-        "tags": [
-          "cars",
-          "car review",
-          "nissan sentra"
-        ],
-        "paywall": false,
-        "impact": "normal",
-        "score": 0.7588
-      },
-      {
-        "id": "13d7dbd0fb56d767",
-        "title": "Gemini Agent",
-        "url": "https://gemini.google/overview/agent/",
-        "source": "Hacker News",
-        "lane": "ai",
-        "published_ts": 1797268351000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:504"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.9933
+        "score": 0.9231
       }
     ],
     "science": [
+      {
+        "id": "0e2de2b025326b00",
+        "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+        "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+        "source": "TechCrunch",
+        "lane": "science",
+        "published_ts": 1797332400000,
+        "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+        "tags": [
+          "climate",
+          "biotech & health",
+          "fundraising",
+          "fusion power"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 0.9763
+      },
+      {
+        "id": "d19ddc9f18e66b64",
+        "title": "Understanding Complementarity Among Process Reward Models",
+        "url": "https://arxiv.org/abs/2612.19505",
+        "source": "arXiv cs.AI",
+        "lane": "science",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19505v1 Announce Type: new Abstract: Process reward models (PRMs) score intermediate steps of LLM reasoning, yet different designs are usually studied separately, leaving their relationships and potential gains from fusion unclear. We present a unified study of PRM complementarity and fusion: we organize the design space along four dimensions, instantiate nine representative PRMs on one",
+        "tags": [
+          "cs.ai",
+          "cs.cl",
+          "cs.lg"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.2209
+      },
+      {
+        "id": "4f5955d4cb1a300f",
+        "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+        "url": "https://arxiv.org/abs/2612.19157",
+        "source": "arXiv cs.AI",
+        "lane": "science",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that ref",
+        "tags": [
+          "cs.ai",
+          "cs.lg",
+          "physics.flu-dyn"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1305
+      },
+      {
+        "id": "a850be828a51889e",
+        "title": "Physics-Informed Learning for Quadrotor Dynamics",
+        "url": "https://arxiv.org/abs/2612.19549",
+        "source": "arXiv cs.AI",
+        "lane": "science",
+        "published_ts": 1797310800000,
+        "summary": "arXiv:2612.19549v1 Announce Type: new Abstract: A data-driven learned quadrotor dynamic model can predict force and torque based on features such as motor speeds and velocity, but the error in the prediction may accumulate over a long trajectory. We examine several physical constraints to see if they can reduce the error which is accumulated under long trajectories on the NeuroBEM flight dataset. ",
+        "tags": [
+          "cs.ai",
+          "cs.ro"
+        ],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1305
+      },
       {
         "id": "af2b7b225689b119",
         "title": "Voyager 1 Lives Once More",
@@ -2931,7 +2969,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.2339
+        "score": 1.1191
       },
       {
         "id": "9b7122ec995cd2ee",
@@ -2944,7 +2982,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.8185
+        "score": 0.7423
       },
       {
         "id": "c7e214ef1863458c",
@@ -2959,7 +2997,20 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.1953
+        "score": 1.0841
+      },
+      {
+        "id": "45aa4bdcf40c51b7",
+        "title": "Retraction Note: In vivo base editing of <i>Chd3</i> rescues behavioural abnormalities in mice",
+        "url": "https://www.nature.com/articles/s41586-026-11525-0",
+        "source": "Nature",
+        "lane": "science",
+        "published_ts": 1797292800000,
+        "summary": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+        "tags": [],
+        "paywall": false,
+        "impact": "high",
+        "score": 1.1245
       },
       {
         "id": "999bc42f6d43460c",
@@ -2979,7 +3030,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0268
+        "score": 0.9313
       },
       {
         "id": "2dadaa1e8d0a2f00",
@@ -2994,7 +3045,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0737
+        "score": 0.9738
       },
       {
         "id": "84c924667ebf1866",
@@ -3009,7 +3060,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9387
+        "score": 0.8514
       },
       {
         "id": "f00e443c9b2245af",
@@ -3029,7 +3080,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0023
+        "score": 0.909
       },
       {
         "id": "e5f9ff4510674e16",
@@ -3049,7 +3100,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 1.0771
+        "score": 0.9769
       },
       {
         "id": "e36a059f04e711ce",
@@ -3064,7 +3115,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9986
+        "score": 0.9056
       },
       {
         "id": "0c44c057547a307c",
@@ -3083,7 +3134,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9063
+        "score": 0.822
       },
       {
         "id": "c7f3425986d09bec",
@@ -3098,7 +3149,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.986
+        "score": 0.8943
       },
       {
         "id": "0d0bc695b38c8526",
@@ -3114,7 +3165,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.6291
+        "score": 0.5706
       },
       {
         "id": "87dc37ed902c79ea",
@@ -3129,7 +3180,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.9672
+        "score": 0.8772
       },
       {
         "id": "743ab938d23188e4",
@@ -3144,7 +3195,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.981
+        "score": 0.8898
       },
       {
         "id": "740ca4af47c4c81e",
@@ -3162,7 +3213,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.674
+        "score": 0.6113
       },
       {
         "id": "9468fe289e7b0664",
@@ -3175,7 +3226,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.5825
+        "score": 0.5283
       },
       {
         "id": "b1fcd5febccb990d",
@@ -3188,7 +3239,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.5524
+        "score": 0.501
       },
       {
         "id": "d05d6bb4f8d08635",
@@ -3203,7 +3254,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.848
+        "score": 0.7691
       },
       {
         "id": "75a161d4a06490bf",
@@ -3218,7 +3269,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.848
+        "score": 0.7691
       },
       {
         "id": "41424cebe36d5f61",
@@ -3233,7 +3284,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.848
+        "score": 0.7691
       },
       {
         "id": "608eea0bf9f3f4e4",
@@ -3249,7 +3300,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.848
+        "score": 0.7691
       },
       {
         "id": "db4659ce2d4f87f6",
@@ -3265,7 +3316,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7852
+        "score": 0.7122
       },
       {
         "id": "71dbf996a041ff81",
@@ -3282,7 +3333,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7852
+        "score": 0.7122
       },
       {
         "id": "d76ef7e4d1d4bae5",
@@ -3297,7 +3348,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7852
+        "score": 0.7122
       },
       {
         "id": "5c0c71f7d51730e1",
@@ -3312,7 +3363,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7852
+        "score": 0.7122
       },
       {
         "id": "e7d7aa9e46569a99",
@@ -3328,7 +3379,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7852
+        "score": 0.7122
       },
       {
         "id": "db8c2fade25db43e",
@@ -3341,7 +3392,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.7811
+        "score": 0.7084
       },
       {
         "id": "168c71ee52074da3",
@@ -3354,7 +3405,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.7811
+        "score": 0.7084
       },
       {
         "id": "3ed15e42b0d0adff",
@@ -3367,7 +3418,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.7811
+        "score": 0.7084
       },
       {
         "id": "4ae7f5fbd7606424",
@@ -3380,7 +3431,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.7811
+        "score": 0.7084
       },
       {
         "id": "6fc08796c6f2ec25",
@@ -3393,7 +3444,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.7811
+        "score": 0.7084
       },
       {
         "id": "13ff423b1476f2e0",
@@ -3406,7 +3457,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.7811
+        "score": 0.7084
       },
       {
         "id": "0eddbaf6da53a1d6",
@@ -3419,7 +3470,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.7811
+        "score": 0.7084
       },
       {
         "id": "df1412d82524131c",
@@ -3434,7 +3485,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.7512
+        "score": 0.6813
       },
       {
         "id": "02434e210e2c27a7",
@@ -3451,7 +3502,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.5143
+        "score": 0.4665
       },
       {
         "id": "57b2eb185ad561de",
@@ -3467,7 +3518,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.4565
+        "score": 0.414
       },
       {
         "id": "0ce8de7c0faff1f6",
@@ -3480,7 +3531,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.5961
+        "score": 0.5406
       },
       {
         "id": "9116de878b6ad18b",
@@ -3495,7 +3546,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.4432
+        "score": 0.402
       },
       {
         "id": "7803e44325278f7c",
@@ -3512,7 +3563,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.4712
+        "score": 0.4273
       },
       {
         "id": "17b612b31fd3b88f",
@@ -3532,7 +3583,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2789
+        "score": 0.2529
       },
       {
         "id": "e916fbc3ef848cbc",
@@ -3545,7 +3596,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.2807
+        "score": 0.2546
       },
       {
         "id": "4017ce76b34375e5",
@@ -3565,7 +3616,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2849
+        "score": 0.2584
       },
       {
         "id": "a6e3c79a45880d60",
@@ -3583,7 +3634,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.3681
+        "score": 0.3338
       },
       {
         "id": "684804e040fdd01f",
@@ -3598,7 +3649,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.3778
+        "score": 0.3426
       },
       {
         "id": "79e2ab3fa51ef636",
@@ -3613,7 +3664,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.3238
+        "score": 0.2937
       },
       {
         "id": "ddcaa94db9ceabb6",
@@ -3626,7 +3677,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.31
+        "score": 0.2811
       },
       {
         "id": "85da46032f985a65",
@@ -3641,7 +3692,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2931
+        "score": 0.2659
       },
       {
         "id": "e380841d6d2d5ce6",
@@ -3654,7 +3705,7 @@
         "tags": [],
         "paywall": false,
         "impact": "high",
-        "score": 0.1985
+        "score": 0.18
       },
       {
         "id": "29ca785b0d3ad87e",
@@ -3673,7 +3724,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.1901
+        "score": 0.1724
       },
       {
         "id": "e93ebd200cef1d57",
@@ -3688,7 +3739,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2785
+        "score": 0.2526
       },
       {
         "id": "44c2dc5560e88082",
@@ -3703,7 +3754,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2785
+        "score": 0.2526
       },
       {
         "id": "7ae78b93e593eba2",
@@ -3718,7 +3769,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2767
+        "score": 0.2509
       },
       {
         "id": "f7671163db45087c",
@@ -3733,7 +3784,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2217
+        "score": 0.2011
       },
       {
         "id": "c29856097f5bd64b",
@@ -3752,7 +3803,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2502
+        "score": 0.2269
       },
       {
         "id": "4c57c1a998bdc987",
@@ -3767,98 +3818,7 @@
         ],
         "paywall": false,
         "impact": "high",
-        "score": 0.2714
-      },
-      {
-        "id": "eb0c7a87ff3ec012",
-        "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-        "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-        "source": "Hacker News",
-        "lane": "science",
-        "published_ts": 1797010569000,
-        "summary": "",
-        "tags": [
-          "hn",
-          "points:75"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.2502
-      },
-      {
-        "id": "65070d6d4b410503",
-        "title": "Surface-Mounting a Nuclear Magnetic Resonance Sensing Qubit Sensor",
-        "url": "https://hackaday.com/2026/12/11/surface-mounting-a-nuclear-magnetic-resonance-sensing-qubit-sensor/",
-        "source": "Hackaday",
-        "lane": "science",
-        "published_ts": 1797006648000,
-        "summary": "Although quantum sensors using qubits promise exceptional sensitivity and accuracy, manufacturing them in a way that doesn’t require them to be coddled in a bulky setup or contained deep within …read more",
-        "tags": [
-          "science",
-          "quantum sensor"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.2722
-      },
-      {
-        "id": "94e4a9f053f2e9d8",
-        "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-        "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-        "source": "Ars Technica Science",
-        "lane": "science",
-        "published_ts": 1797006310000,
-        "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
-        "tags": [
-          "culture",
-          "science",
-          "biology",
-          "disease vectors",
-          "entomology",
-          "mosquitoes"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.2329
-      },
-      {
-        "id": "64bd3af176e0f17e",
-        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-        "source": "TechCrunch",
-        "lane": "science",
-        "published_ts": 1797005427000,
-        "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-        "tags": [
-          "ai",
-          "climate",
-          "data centers",
-          "heat pumps",
-          "karman industries"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.1734
-      },
-      {
-        "id": "3e1f781b43f572d6",
-        "title": "We may have spotted the first exomoons",
-        "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-        "source": "Ars Technica Science",
-        "lane": "science",
-        "published_ts": 1797005338000,
-        "summary": "We're not sure if the planet they're orbiting orbits a star.",
-        "tags": [
-          "science",
-          "astronomy",
-          "exomoon",
-          "exoplanet",
-          "moon",
-          "planet"
-        ],
-        "paywall": false,
-        "impact": "high",
-        "score": 0.2317
+        "score": 0.2462
       }
     ]
   },
